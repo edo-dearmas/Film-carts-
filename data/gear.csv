@@ -1,0 +1,13 @@
+item,length_mm,width_mm,height_mm,mass_kg,notes
+4x4 flag frame (US),1219,13,1219,3.0,dressed ~12-13 thick; pin 180-216 at mid-side
+4x4 flag frame (EU),1200,13,1200,3.0,Kupo / Avenger 120x120
+4x4 floppy,1219,38,1219,3.0,takes 2-3x a flag slot
+42x42 reflector board,1067,44,1067,11.0,honeycomb 11 kg; glass mirror 17-21.4 kg
+US milk crate,483,330,279,2.0,loaded 30-45 kg; real crates vary +-10
+US half crate,483,330,168,1.8,
+Euro container 600x400,594,396,319,,heights 147.5 / 280 / 319; rated 35 kg
+Euro container 400x300,396,297,319,,
+UK 25 L crate,,,,,Hippo carts; measure before sizing
+Full apple box,508,305,203,4.3,half 102 / quarter 51 / pancake 25 on the same footprint
+C-stand 40 in collapsed,1350,700,,7.2,with head and arm; slots brand-specific
+Gel roll (colour),1220,58,58,1.33,slim rolls dia 34-38; heavy diffusion 60-64

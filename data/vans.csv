@@ -1,0 +1,14 @@
+model,door_height_mm,door_width_mm,sill_min_mm,sill_max_mm,source
+Mercedes Sprinter (high roof),1927,1555,566,626,knowledge-gaps doc
+VW Crafter normal roof,1605,1552,570,670,knowledge-gaps doc (sill 570 FWD / 670 RWD)
+VW Crafter high roof,1840,1552,570,670,knowledge-gaps doc
+Ford Transit H2,1748,1565,,,knowledge-gaps doc
+Ford Transit H3,1987,1565,,,knowledge-gaps doc
+Iveco Daily H1,1450,1530,735,775,knowledge-gaps doc (2003 sheet)
+Iveco Daily H2,1800,1530,735,775,knowledge-gaps doc
+Iveco Daily H3,2000,1530,735,775,knowledge-gaps doc
+Renault Master 2010-24,1627,1580,,,knowledge-gaps doc
+Renault Master 2024-on,1755,1537,,,knowledge-gaps doc
+Mercedes Vito,1260,1392,,,knowledge-gaps doc
+Ford Transit Custom,1314,1400,575,593,knowledge-gaps doc
+Opel Vivaro,1220,1628,613,633,knowledge-gaps doc

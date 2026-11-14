@@ -1,0 +1,25 @@
+# Reference: Backstage G-01 MINI as measured from the 2023 catalogue drawings and photos
+# (edo-flag-cart skill, "The G-01 MINI as measured"). Gauges, caster mass and rating are practice, not measured.
+name: Backstage G-01 MINI (reference)
+frame:
+  length: 1321
+  width: 540
+  bottom_agl: 245
+  floor_agl: 267
+  top_agl: 1538          # top frame 1271 above the floor
+  tube: {kind: shs, a: 25, t: 1.5}
+rails:
+  heights_above_floor: [608, 810]
+  section: {kind: flat, h: 24, t: 5}
+  far_end: true
+dividers: {count: 3, pitch: 57, section: {kind: shs, a: 12, t: 1.5}, floor_strips: true}
+tray: {t: 1.5, rim: 50}
+top_pan: {length: 1315, width: 527, lip: 50, t: 1.5, material: steel, top_agl: 1588}
+handles: {reach: 67, mass_kg: 1.0}
+casters: {n: 4, wheel_d: 203, wheel_width: 80, mass_each_kg: 2.2, rating_kg: 136, swivel_offset: 60, track: 444, wheelbase: 1024}
+pins: {orientation: forward, projection: 110}
+payload:
+  - {name: 28 flags, mass_kg: 84, z_above_floor: 610}
+  - {name: 2 boards, mass_kg: 22, z_above_floor: 534}
+known_tare_kg: 63.2
+van_ramp: {sill_mm: 600, length_mm: 3000, rating_kg: 408}

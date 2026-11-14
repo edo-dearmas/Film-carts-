@@ -1,0 +1,36 @@
+# Edo's cart at Issue 01 (11 Nov 2026), from the edo-flag-cart skill and the design record.
+# Box-level model for checks only; the shop drawings came from the Issue 01 CadQuery model.
+name: Edo flag cart Issue 01
+frame:
+  length: 1321
+  width: 540
+  bottom_agl: 294        # model z 0 is the under-frame underside, ground 294 below
+  floor_agl: 321         # floor top at model z 27
+  top_agl: 1595          # cage top: pan floor 1685 minus the 90 the pan frame sits above it
+  tube: {kind: shs, a: 25, t: 1.5}
+width_overall: 546
+rails:
+  heights_above_floor: [543.5, 810]
+  section: {kind: shs, a: 25, t: 1.5}
+  far_end: true
+dividers: {count: 3, pitch: 58, section: {kind: shs, a: 16, t: 1.5}, mid_bars: true, mid_bar_height: 810}
+tray: {t: 2.0, rim: 50}
+top_pan: {length: 1315, width: 527, lip: 48, t: 2.0, material: aluminium, top_agl: 1733}
+handles: {reach: 76, mass_kg: 1.5}
+casters: {n: 4, wheel_d: 260, wheel_width: 85, mass_each_kg: 3.85, rating_kg: 200, swivel_offset: 80, track: 406, wheelbase: 1078,
+          axle_bar: {kind: flat, h: 175, t: 6}}
+pins: {orientation: forward, projection: 124}
+extras:
+  - {name: crate box, mass_kg: 8.0, z_agl: 200}
+  - {name: gel shelf, mass_kg: 7.0, z_agl: 1583}
+  - {name: retaining bar, mass_kg: 1.3, z_agl: 877}
+  - {name: powder and fasteners, mass_kg: 1.8, z_agl: 900}
+payload:
+  - {name: 28 flags, mass_kg: 84, z_above_floor: 610}
+  - {name: 2 boards, mass_kg: 22, z_above_floor: 534}
+  - {name: gel rolls, mass_kg: 8, z_above_floor: 1262}
+  - {name: light gear on pan (use limit), mass_kg: 10, z_above_floor: 1464}
+  - {name: 2 half crates in the box, mass_kg: 30, z_above_floor: -120}
+known_tare_kg: 86.2
+allowance_pct: 0          # powder and fasteners are modelled as extras
+van_ramp: {sill_mm: 600, length_mm: 3000, rating_kg: 408}

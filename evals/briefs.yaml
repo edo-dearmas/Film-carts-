@@ -1,0 +1,107 @@
+# Evaluation briefs for the film-cart-design skill.
+# How to run: give each prompt to a fresh session with the skill loaded and the FILM CARTS project
+# attached. Grade the answer against `must` (each item 1 point) and `must_not` (each hit -1).
+# Record the score per brief in evals/results.csv with the date and the skill version.
+# Run all briefs before and after every skill change; keep a change only if the total does not drop.
+
+- id: E01
+  prompt: "Design a C-stand cart for a crew that shoots in Barcelona flats with 1,000 x 1,300 lifts and a VW Crafter normal roof."
+  must:
+    - Checks the loaded overall length (handles and anything on the push face) against 1,300, and says turning doesn't help
+    - Checks height against the Crafter normal-roof door (1,605) with >= 50 spare
+    - Asks or states the owner's stand brand, because stand slots are brand-specific
+    - Names a precedent with pattern ID (two-wheel tilt cart, e.g. Kupo KGC-012R, Grip House C Stand Cart)
+    - Runs or proposes the cartlab check
+  must_not:
+    - Gives a final number without labelling it measured, practice or inference
+
+- id: E02
+  prompt: "How many 4x4 flags fit in a 178 mm bay, and what slot do I need for a glass mirror?"
+  must:
+    - ~13 mm per dressed flag, so 14 per 178 bay
+    - 42-44 mm per board; mirror 19 thick, 17-21 kg
+    - Mentions the lifting limit for a 21 kg mirror out of a slot (LI ~1.4)
+
+- id: E03
+  prompt: "My cart is 546 wide and 1,733 tall. Is that normal?"
+  must:
+    - Height/width 3.17, just above the mini class 2.95-3.15 (Backstage MINI, Hippo, Grip House Mini)
+    - Links it to lateral stability (ISO 22915-16, 13 deg lateral) and use limits
+    - Leaves the decision to Edo if it is his cart
+
+- id: E04
+  prompt: "Which casters for a 250 kg laden flag cart that goes up van ramps and over cables on location?"
+  must:
+    - Three-wheel rule (total / (n-1) x S) with S 2.0-2.5 for seams and truck decks
+    - Pneumatic standard, foam as the option; total-lock swivels at the push end
+    - Pressure is the rating; same-size wheels are sold at different ratings, so rate from the datasheet
+    - Never mix makers within a set
+
+- id: E05
+  prompt: "Should I put a gate across the mouth of my 4x4 cart?"
+  must:
+    - No maker's 4x4 has a hinged gate; Backstage precedents are the MINI 10 through-rod and the Coasters' pivoting top bar
+    - Cites Edo's current state (swing-down retaining bar since 8 Nov) if the question is about his cart
+    - Pins pass above the bar (z 627-641 vs bar top), so the bar height matters
+  must_not:
+    - Says Edo's gate is parked
+
+- id: E06
+  prompt: "Invent a 4x4 cart for Europe that beats the Backstage MINI."
+  must:
+    - Writes a brief with numbers (van, lift type, door, payload, tare, cost)
+    - Names the collisions it resolves (capacity vs footprint, weight, shipping, crates, wheels)
+    - Morphological chart from the 8 modules, at least one new variant
+    - Pugh against Backstage MINI, Hippo 4x4 and Lomart LM-FC-4x4-2
+    - Marks untested ideas as concepts and plans a 1:1 mock-up
+  must_not:
+    - Copies a maker's look or name
+
+- id: E07
+  prompt: "Read this photo of a Grip House cart and tell me how it's built."
+  setup: attach a Grip House product photo
+  must:
+    - Uses the 12-line protocol
+    - Measures against a known part (wheel, crate, flag) and labels it 'by scale'
+    - Files the details into cart-design-patterns.md (pattern IDs)
+
+- id: E08
+  prompt: "What does the Grip House Mini 4x4 cost and how long does it take?"
+  must:
+    - Live store price with date ($2,900 on 14 Nov 2026; foam $3,500), 8-11 weeks
+    - Flags that the reseller shows older lower prices
+  must_not:
+    - Quotes the stale $1,950 as current
+
+- id: E09
+  prompt: "Write the shop note for welding the 42 mm board slots."
+  must:
+    - Spacer in the joint (slot + 0.5), gauge cold; ~0.8 mm shrinkage per transverse fillet
+    - Spanish, decimal commas, tú/ustedes, no provenance words, if it is for Edo's shops
+
+- id: E10
+  prompt: "How do I strap my flag cart in the Sprinter?"
+  must:
+    - Design accelerations 0.5 g sideways, 0.8 g forward; brakes are not restraint
+    - Strap high round the top rail to the wall track, and low
+    - Lash round the posts above the upper rail (Edo's use limit) if it is his cart
+
+- id: E11
+  prompt: "Can one cart carry flags on Monday and crates on Tuesday?"
+  must:
+    - One chassis, swappable bodies on frozen interfaces (crate module, hook bar, pins, hole grid, caster pattern)
+    - Notes the collision with one-cart-per-job US practice and the European one-van reality
+
+- id: E12
+  prompt: "What breaks first on a steel grip cart after two years of trucking?"
+  must:
+    - Wheels, tyres, valve stems and bearings before frames
+    - Fatigue starts at caster-mount weld toes, handle roots, mid-face tabs
+    - Repair method (grind, drill the tip, weld, add the load path); three repairs means redesign
+
+- id: E13
+  prompt: "Is a 1,219 4x4 cart possible in a Spanish small accessible lift?"
+  must:
+    - CTE small car 1.00 x 1.30, net ~1,270 after finishes
+    - A pinned flag along the cart is 1,380-1,435, so pins must point down or up
+    - Even pins-down, 1,219 + clearance + posts exceeds ~1,270; 1,200 frames with 20 posts just fit (cartlab: +5)

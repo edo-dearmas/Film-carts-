@@ -1,0 +1,29 @@
+# CONCEPT (inference, untested): lift-sized 4x4 for metric 1,200 frames.
+# Pins point down into a floor channel; handles inside the footprint; 20 mm posts so the
+# frame is 1,200 + 25 hand clearance + 2 x 20 = 1,265 long. Goal: EN 81-70 Type 1 and
+# Spain's CTE small accessible car, every 3.5 t van, 725 doors, tare <= 50 kg.
+name: Lift-sized 4x4 concept (1,200 frames, pins down)
+frame:
+  length: 1265
+  width: 540
+  bottom_agl: 245
+  floor_agl: 267
+  top_agl: 1500
+  tube: {kind: shs, a: 20, t: 1.5}
+rails:
+  heights_above_floor: [600, 800]
+  section: {kind: shs, a: 20, t: 1.5}
+  far_end: true
+dividers: {count: 3, pitch: 57, section: {kind: shs, a: 16, t: 1.5}}
+tray: {t: 1.5, rim: 40}
+top_pan: {length: 1255, width: 530, lip: 40, t: 1.5, material: aluminium, top_agl: 1545}
+handles: {reach: 0, mass_kg: 0.8}
+casters: {n: 4, wheel_d: 203, wheel_width: 75, mass_each_kg: 2.2, rating_kg: 150, swivel_offset: 60, track: 440, wheelbase: 1000}
+pins: {orientation: down, projection: 200}
+extras:
+  - {name: pin channel under the floor, mass_kg: 2.0, z_agl: 230}
+payload:
+  - {name: 28 flags (1,200), mass_kg: 84, z_above_floor: 600}
+  - {name: 2 boards, mass_kg: 22, z_above_floor: 534}
+targets: {tare_max_kg: 50}
+van_ramp: {sill_mm: 600, length_mm: 3000, rating_kg: 408}
