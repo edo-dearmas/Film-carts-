@@ -10,6 +10,7 @@ Edo de Armas's design engine for film, TV and photo carts: US function at Europe
 | `configs/*.yaml` | Cart concepts: the Backstage MINI reference, Edo's Issue 01, the lift-sized 4x4 concept |
 | `tests/` | Formula checks against the skill's worked numbers, and config sanity checks |
 | `evals/briefs.yaml` | Test briefs to score the `film-cart-design` skill before and after every change |
+| `evals/coverage.py` | Static audit: is every fact the briefs need in the lean skills, or in the project doc they point to? `tests/test_skill_coverage.py` fails if a trim drops one |
 | `skill/` | The current skills: `film-cart-design` (lean core) and `edo-flag-cart` (Edo's own cart) |
 | `skill-archive/` | The previous full-length skill (14 Nov 2026) and the two docs it leaned on |
 

@@ -69,7 +69,7 @@ The previous full-length version of this skill (14 Nov 2026, ~95 KB) is archived
 - **Gaps crews still have:** a metric Euro-box 4x4 cart from southern Europe; honest spec sheets; flat-proof wheels that don't flat-spot; protected rig cradles; knock-down steel grip carts.
 
 ## 4. Gear that sets the dimensions (key numbers)
-- **4x4 flags:** frame 1,219 (US) or 1,200 (EU); 3/8 in pin at mid-side adds 180–216; 10 thick bare, 12–13 dressed; slot pitch ~13 per flag, 38 per floppy, 42–44 per board. 42x42 board: 1,067 square; mirror 17–21 kg.
+- **4x4 flags:** frame 1,219 (US) or 1,200 (EU); 3/8 in pin at mid-side adds 180–216; 10 thick bare, 12–13 dressed; slot pitch ~13 per flag, 38 per floppy, 42–44 per board. 42x42 board: 1,067 square, yoke off in the slot; honeycomb 11 kg; glass mirror 19 thick, 17–21 kg.
 - **Bay length** = longest frame + ~50: 1,270 clear on the MINI. Pins face the mouth and stand 80–140 out with the flag pushed back. Count them in every loaded length.
 - **Rail heights** at simple fractions of the flag (½ and ⅔).
 - **C-stands:** 40 in collapsed 1,350, 20 in 760, slots brand-specific. Combos and overheads ride flat or on their own wheels, never upright on a van-height cart.
@@ -82,7 +82,7 @@ The previous full-length version of this skill (14 Nov 2026, ~95 KB) is archived
 - **Rolling:** F = f·W/R; c ≈ 0.01–0.015 on hard floors, 0.02–0.08 on gravel, 0.2–0.4 on loose sand; starting force 2–2.5x rolling.
 - **Swivel envelope:** R_sw = √((s+D/2)² + (w/2)²), ~200–220 for 250–260 wheels. Keep frame, box, brake and toes outside it (+120 where a foot can be trapped).
 - **Brakes:** total-lock on two swivels at the same end. Brakes are not transport restraint.
-- **Caster sizing:** load per caster = (cart + load)/(n−1) x S; S 1.0–1.5 indoors, 1.5–2.2 outdoors over obstacles. Never mix makers within a set. Have the datasheet before drilling.
+- **Caster sizing:** load per caster = (cart + load)/(n−1) x S; S 1.0–1.5 indoors, 1.5–2.2 outdoors over obstacles. Caster distributors use 1.5 on smooth floors, 2.0 over seams and thresholds, 2.5 for truck-deck transfers; film carts live on thresholds and liftgates, so size at 2.0–2.5. Same-size wheels are sold at ratings 60 % apart: rate from the exact datasheet. Never mix makers within a set. Have the datasheet before drilling.
 - **Stability:**
   - Static tip tan θ = b/h; each 10 mm of track ≈ +0.35°, each 100 mm of CoG ≈ −2°. Aim ≥15° sideways laden where width allows; a 540 Mini sits near the limit and is managed by use limits.
   - Never push a tall cart sideways at pace or turn across a ramp.
@@ -184,10 +184,10 @@ All rules, decisions, measured MINI reference, current state, shop-facing rules 
   - Never re-torque a loose kingpin: retire the caster.
 - **First-article test** (ISO 22915-16 logic):
   - Unladen into a 20 mm bar at 1 m/s.
-  - Tilt: unladen 36 / 23 %, top-loaded 18 / 18 %, spread load 27 / 23 % (longitudinal / lateral).
+  - Tilt: unladen 36 / 23 %, top-loaded 18 / 18 %, spread load 27 / 23 % (longitudinal / lateral). In degrees: 18 % = 10.2°, 23 % = 13.0°, 27 % = 15.1°, 36 % = 19.8°. So a laden cart needs ~13° sideways with the load spread and ~10° with it on the top shelf; the top shelf's limit is a stability number, not a strength number.
   - Static 1.25x for 30 min with no set.
   - One-off protocol: also a 1 km laden route and a caster dropped 50 mm ten times.
-- **Lifting (NIOSH, INSST):** a crate onto a pan at 1.65–1.70 m has a recommended limit of ~7 kg. Heavy items low, nothing heavy above 1.5 m, nothing deposited above 1.75 m.
+- **Lifting (NIOSH, INSST):** a crate onto a pan at 1.65–1.70 m has a recommended limit of ~7 kg. Heavy items low, nothing heavy above 1.5 m, nothing deposited above 1.75 m. A 42x42 board out of a slot: RWL ≈ 15 kg, so an 11 kg honeycomb is fine and a 21 kg glass mirror is LI ~1.4: lift it square, never from the pan.
 - **Shop floor:**
   - Shrinkage ~0.8 mm per transverse fillet: weld toleranced slots with a spacer (slot + 0.5) and gauge them cold.
   - Torque 8.8: M6 10–11, M8 24–27, M10 48–54, M12 83–91 N·m.
@@ -204,13 +204,13 @@ Detail: `claude/euro-american-cart-brief.md`.
   - Industry interfaces; an open working face.
 - **Europe's hard limits** (at the loaded overall size):
   - Height ≤ 1,600 for any 3.5 t van with a standard rear door; up to ~1,750 only in high-roof vans.
-  - Length ≤ 1,395 for EN 81-70 Type 2 lifts (1,100 x 1,400); ≤ ~1,265–1,295 for Type 1 (1,000 x 1,300) and Spain's CTE small car. Turning doesn't help.
+  - Length ≤ 1,395 for EN 81-70 Type 2 lifts (1,100 x 1,400); ≤ ~1,265–1,295 for Type 1 (1,000 x 1,300) and Spain's CTE small car (1.00 x 1.30, ~970 x 1,270 net of finishes). Turning doesn't help.
   - Width ≤ 560 (540 preferred) for 725 leaves.
   - Cart + load + one grip within a 450 / 630 kg lift.
   - Beat the steel Minis' 62–82 kg (target ≤ 50–55 kg, *inference*).
   - Euro containers alongside US crates; 1,200 frames alongside 1,219.
 - **Seven collisions:**
-  1. Capacity against footprint: a pinned 4x4 is 1,380–1,435 along the cart, so Type 1 lifts need pins down or up.
+  1. Capacity against footprint: a pinned 4x4 is 1,380–1,435 along the cart, so Type 1 lifts need pins down or up. First `cartlab` concept (14 Nov 2026): 1,200 frames, pins down, 20 posts give 1,265 loaded, Type 1 +35, CTE small car +5 (marginal); 1,219 frames fail the CTE car. A direction to mock up, not a design.
   2. Strength against weight: steel chassis and ladders, aluminium pans and shelves.
   3. Welded toughness against shipping: welded sub-assemblies, captive bolts.
   4. One cart per job against one van: one chassis, swappable bodies.
