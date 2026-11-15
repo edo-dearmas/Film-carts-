@@ -47,7 +47,7 @@ CHECKS = [
     ("E06", "collisions named", [r"collision"], "skill"),
     ("E06", "morphological chart, 8 modules, a new variant", [r"morphological", r"8 modules"], "skill"),
     ("E06", "Pugh vs MINI, Hippo 4x4, Lomart LM-FC-4x4-2", [r"pugh", r"hippo", r"LM-FC-4x4-2"], "skill"),
-    ("E06", "untested ideas marked concept; 1:1 mock-up", [r"concept", r"1:1 mock.up"], "skill"),
+    ("E06", "untested ideas marked concept; 1:1 mock-up", [r"untested ideas stay marked as concepts", r"1:1 mock.up"], "skill"),
     ("E06", "copy functions never a look or name", [r"never a maker.s look"], "skill"),
     ("E07", "12-line photo protocol", [r"12.line"], "skill"),
     ("E07", "measure against a known part, label 'by scale'", [r"by scale"], "cart-photo-analysis.md"),

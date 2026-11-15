@@ -226,7 +226,7 @@ Detail: `claude/euro-american-cart-brief.md`.
   6. A 1:1 mock-up.
   7. A field test, then file the lessons.
 
-  Every new feature names the collision it resolves and the number it improves. Copy functions, never a maker's look or name.
+  Every new feature names the collision it resolves and the number it improves. Untested ideas stay marked as concepts. Copy functions, never a maker's look or name.
 
 ## 12. Tools: cartlab
 `cartlab` is the design engine in Edo's `film-carts` repository: data tables for vans, lifts, doors, gear and benchmark carts; a parametric 4x4 generator; and automatic checks for envelope, stability, casters, ramp push and tare. When the repository is in the session, run `python -m cartlab check configs/<concept>.yaml` for every concept and quote its table. Add new data to `data/*.csv` rather than to prose. Run `pytest` before trusting a change.
