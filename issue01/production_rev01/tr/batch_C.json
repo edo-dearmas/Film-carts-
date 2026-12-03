@@ -1,0 +1,432 @@
+[
+ {
+  "en": "4x4 FLAG CART — GENERAL ARRANGEMENT — REV AD (sheet 1 of 9)",
+  "raw": "4x4 FLAG CART — GENERAL ARRANGEMENT — REV AD  (sheet 1 of 9)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Welded steel flag cart, 1320 x 540 frame, on 250 mm casters (2 swivel with brake at the push end, 2 rigid at the far end). Flags slide in at the open push end; a removable crate box hangs under the floor between the wheels; a gel shelf sits under the top pan. All mm. HEIGHTS ON THIS SHEET ARE ABOVE GROUND (AGL). The part sheets use model z, with z 0 = underside of the under-frame = 291 AGL. Load shown pale blue (fit check only, not supplied).",
+  "raw": "Welded steel flag cart, 1320 x 540 frame, on 250 mm casters (2 swivel with brake at the push end, 2 rigid at the far end). Flags slide in at the open push end; a removable crate box hangs under the floor between the wheels;\na gel shelf sits under the top pan. All mm. HEIGHTS ON THIS SHEET ARE ABOVE GROUND (AGL). The part sheets use model z, with z 0 = underside of the under-frame = 291 AGL. Load shown pale blue (fit check only, not supplied).",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Planos propiedad de Edoardo de Armas © 2026 — uso exclusivo para el presupuesto y la fabricación de este encargo.",
+  "raw": "Planos propiedad de Edoardo de Armas © 2026 — uso exclusivo para el presupuesto y la fabricación de este encargo.",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "SIDE ELEVATION (side A; push end on the left)",
+  "raw": "SIDE ELEVATION (side A; push end on the left)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1396 over the handles",
+  "raw": "1396 over the handles",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1408 overall (the far wheels stand 12 past the far face)",
+  "raw": "1408 overall (the far wheels stand 12 past the far face)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1320 frame",
+  "raw": "1320 frame",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1090 wheelbase (kingpins)",
+  "raw": "1090 wheelbase (kingpins)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "99 crate-box underside",
+  "raw": "99  crate-box underside",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "291 under-frame underside",
+  "raw": "291  under-frame underside",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "318 floor",
+  "raw": "318  floor",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "368 tray rim top",
+  "raw": "368  tray rim top",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "926 lower rails (bottom)",
+  "raw": "926  lower rails (bottom)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1128 upper rails (bottom)",
+  "raw": "1128  upper rails (bottom)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1580 gel bed top",
+  "raw": "1580  gel bed top",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1689 top frame (bottom)",
+  "raw": "1689  top frame (bottom)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1764 pan lip top",
+  "raw": "1764  pan lip top",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1996 with 3 crates on the pan",
+  "raw": "1996  with 3 crates on the pan",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "handles 967-1347",
+  "raw": "handles 967-1347",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "crate box (2 half crates, load from either side)",
+  "raw": "crate box (2 half crates, load from either side)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "gel shelf (rolls lengthwise, in from the push end)",
+  "raw": "gel shelf (rolls lengthwise, in from the push end)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "28 flags + 2 boards (pale blue)",
+  "raw": "28 flags + 2 boards (pale blue)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "PUSH-END ELEVATION (side A left) slots 42 +2/-0, bays = rest",
+  "raw": "PUSH-END ELEVATION (side A left)\nslots 42 +2/-0, bays = rest",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "540 frame",
+  "raw": "540 frame",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "546 at the caster plates",
+  "raw": "546 at the caster plates",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "436 track",
+  "raw": "436 track",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "PLAN from above, pan removed",
+  "raw": "PLAN from above, pan removed",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "pan outline dashed blue; under-frame, caster bars and crate box dashed grey (below the tray); caster plates dotted red",
+  "raw": "pan outline dashed blue; under-frame, caster bars and crate box dashed grey (below the tray); caster plates dotted red",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1090 kingpins",
+  "raw": "1090 kingpins",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "bay 1: 14 flags",
+  "raw": "bay 1: 14 flags",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "two board slots",
+  "raw": "two board slots",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "bay 4: 14 flags",
+  "raw": "bay 4: 14 flags",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Loaded (model fit check, 0 clashes)",
+  "raw": "Loaded (model fit check, 0 clashes)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "WHAT IT CARRIES / WHERE IT GOES",
+  "raw": "WHAT IT CARRIES / WHERE IT GOES",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "• 28 flags 4x4 (1219 sq), 14 per outer bay • 2 reflector / mirror boards in the two 42 slots • gel shelf: 12-13 slim rolls Ø34-38, or 8 Ø58, or 7 Ø60-64, or 5 Ø89 (48 in long) • top pan: 3 milk crates crosswise, 10 kg in all • crate box: 2 half crates (483 x 330 x 165) • rated payload 250 kg (set by the frame; casters rated 250 kg each; cart 84 kg empty) VAN AND RAMP • overall 1408 L x 546 W x 1764 H (pan lip) • high-roof van rear door 1840 x 1554: clears by about 66 while tilting over the sill; crates off the pan first (1996 with crates) • 3.0 m ramp to a 690 sill = 13.3° crest; cart break-over about 20° (crate box 99 off the ground) • 546 wide on a 1.0 m usable ramp TWO SET-UPS (swap the casters: 16 x M10x25) • A, as drawn: crate box on, 250 casters C1/C2 (291 tall): floor 318, pan lip 1764, 84 kg • B: box off (5 knobs), 200 casters C3/C4 (235 tall, optional): all heights 56 lower, pan lip 1708, about 71 kg; medium-roof van doors (1748) clear by about 30, crates off the pan",
+  "raw": "• 28 flags 4x4 (1219 sq), 14 per outer bay\n• 2 reflector / mirror boards in the two 42 slots\n• gel shelf: 12-13 slim rolls Ø34-38, or 8 Ø58,\n   or 7 Ø60-64, or 5 Ø89 (48 in long)\n• top pan: 3 milk crates crosswise, 10 kg in all\n• crate box: 2 half crates (483 x 330 x 165)\n• rated payload 250 kg (set by the frame; casters\n   rated 250 kg each; cart 84 kg empty)\n\nVAN AND RAMP\n• overall 1408 L x 546 W x 1764 H (pan lip)\n• high-roof van rear door 1840 x 1554: clears by\n   about 66 while tilting over the sill; crates off\n   the pan first (1996 with crates)\n• 3.0 m ramp to a 690 sill = 13.3° crest; cart\n   break-over about 20° (crate box 99 off the ground)\n• 546 wide on a 1.0 m usable ramp\n\nTWO SET-UPS (swap the casters: 16 x M10x25)\n• A, as drawn: crate box on, 250 casters C1/C2\n   (291 tall): floor 318, pan lip 1764, 84 kg\n• B: box off (5 knobs), 200 casters C3/C4\n   (235 tall, optional): all heights 56 lower,\n   pan lip 1708, about 71 kg; medium-roof van\n   doors (1748) clear by about 30, crates off the pan",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "SHEET INDEX AND WEIGHT (read from the model)",
+  "raw": "SHEET INDEX AND WEIGHT (read from the model)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-001",
+  "raw": "CB4-001",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "General arrangement",
+  "raw": "General arrangement",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "this sheet",
+  "raw": "this sheet",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-002",
+  "raw": "CB4-002",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Base",
+  "raw": "Base",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "under-frame, caster bars, tray, crate box (removable)",
+  "raw": "under-frame, caster bars, tray, crate box (removable)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-003",
+  "raw": "CB4-003",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Frame",
+  "raw": "Frame",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "posts, side rails, far crossbars, cage and top longs",
+  "raw": "posts, side rails, far crossbars, cage and top longs",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-004",
+  "raw": "CB4-004",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Dividers",
+  "raw": "Dividers",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "3 mouth bars + 3 mid bars",
+  "raw": "3 mouth bars + 3 mid bars",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-005",
+  "raw": "CB4-005",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Gel shelf",
+  "raw": "Gel shelf",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "3 bed bars, mouth tie, far plate, perforated base plate",
+  "raw": "3 bed bars, mouth tie, far plate, perforated base plate",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-006",
+  "raw": "CB4-006",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Top frame + pan",
+  "raw": "Top frame + pan",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "aluminium pan (top longs on sheet 3)",
+  "raw": "aluminium pan (top longs on sheet 3)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-007",
+  "raw": "CB4-007",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Handles",
+  "raw": "Handles",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "2 loop handles",
+  "raw": "2 loop handles",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-008",
+  "raw": "CB4-008",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Cut list, bought parts",
+  "raw": "Cut list, bought parts",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "cut list, sheet-metal parts, bought parts, stock",
+  "raw": "cut list, sheet-metal parts, bought parts, stock",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-009",
+  "raw": "CB4-009",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Details",
+  "raw": "Details",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "crate box views, hole schedule, bend list, vent schedule",
+  "raw": "crate box views, hole schedule, bend list, vent schedule",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "CB4-010",
+  "raw": "CB4-010",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Flat patterns",
+  "raw": "Flat patterns",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "sheet-metal flats for reference; DXF files to cut from (one per part)",
+  "raw": "sheet-metal flats for reference; DXF files to cut from (one per part)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Bought parts",
+  "raw": "Bought parts",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "casters (4) 14.86, fasteners and rivets 0.85",
+  "raw": "casters (4) 14.86, fasteners and rivets 0.85",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Powder coat",
+  "raw": "Powder coat",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "about 6.3 m² at 90 µm",
+  "raw": "about 6.3 m² at 90 µm",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "ROLLING WEIGHT",
+  "raw": "ROLLING WEIGHT",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "steel 61.15 + aluminium 6.35 + bought 15.71 + powder 1.19",
+  "raw": "steel 61.15 + aluminium 6.35 + bought 15.71 + powder 1.19",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Sheet",
+  "raw": "Sheet",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Drawing no.",
+  "raw": "Drawing no.",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Part",
+  "raw": "Part",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Contents",
+  "raw": "Contents",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "kg",
+  "raw": "kg",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "GENERAL NOTES (detail in the one-page fabrication notes)",
+  "raw": "GENERAL NOTES (detail in the one-page fabrication notes)",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "1. Dimensions govern; do not scale. The STEP (same rev) is for checking and CAM; its sheet parts are folded with sharp corners: flats from the drawn sizes with the shop's bend deduction. B1, F3 and D1 are modelled at finished length without the caps, the B3 holes are not modelled and the perforated A2 is modelled solid: cut and drill per sheets 8-9. mm. Flat patterns: one DXF per laser part (sheet 10), developed with K = 0.44 and inside radius = thickness; the shop adjusts them to its own bend deduction. 2. Material: square tube S235JRH (EN 10219-1/-2); round tube Ø25x2 E235 (EN 10305-3); flat bar S275JR (EN 10025-2); sheet DC01 (EN 10130) 1.5 and 2.0; pan aluminium EN AW-5754 H22, 2.0; gel shelf base perforated aluminium 1.5 (Rv5-8). No substitution of section or thickness without written approval. Material certificates EN 10204 type 2.2. 3. Welding MIG/MAG, wire ISO 14341-A G3Si1 Ø0.8, Ar/CO2. Fillet a=1.5 throughout (every joint has a 1.5 tube wall or sheet of 2 or less); every accessible side (flush faces filled and ground); stitch welds on sheet seams as drawn. Order: under-frame upside down → caster bars → tray → divider bars (to the tray) → side ladders (posts, rails, cage long) stood on, square and plumb → far crossbars → divider mid bars → gel shelf → top longs → handles. Crate box bolts on after paint. Weld quality ISO 5817 level C (level D on joints hidden after assembly); welders qualified to ISO 9606-1 or equivalent. 4. Tolerances: ISO 2768-mK and ISO 13920-BF unless stated. Critical: board slots 42 +2/-0 (the bays, 179 nominal, take the remainder), clear length between posts 1270 +2/-0, diagonals within 3 at every level, caster-bar undersides coplanar within 1 (a rocking cart is a reject). ISO 8015 applies. Laser-cut parts ISO 9013-341. 5. Every closed tube vented Ø5 before coating (sheet 9); open tube ends capped with 1.5 plates (K1/K2, sheet 8). Deburr all cut edges; break flat-bar edges. 6. Finish: blast Sa 2½ or spray phosphate (immersion only if every closed tube gets a second vent at the far end), then exterior polyester powder, black hammer (martelé); else RAL 9005 exterior fine texture. 70-90 µm. Mask M10/M6 threads and caster seats (zinc-rich primer on the seats before fitting). Aluminium pan and shelf base coated separately (chromate-free conversion + same powder) and riveted on after coating, the shelf base first; sealant bead between the pan and the steel. Corrosivity category C3 (ISO 12944-2). Checks: film thickness, 5 readings per part (ISO 19840 method); cross-cut adhesion ISO 2409 class 0-1 on a test panel coated with the cart. 7. Casters, bolts, rivets: per sheet 8, bought by the shop (quote also without casters: the client may supply them). Have the casters before drilling the caster bars. A second set of 200 mm casters (C3/C4, set-up B, same hole pattern) is optional and quoted separately. 8. Build only what is drawn: no gussets, extra rails, brackets or accessory mounts. Questions on the drawings go to the client in writing. 9. Inspection: the shop fills in and signs the inspection record (CB4-012) at its hold points: fit-up before welding, before coating, before delivery.",
+  "raw": "1. Dimensions govern; do not scale. The STEP (same rev) is for checking and CAM; its sheet parts are folded with sharp corners: flats from the drawn sizes with the shop's bend deduction.\n    B1, F3 and D1 are modelled at finished length without the caps, the B3 holes are not modelled and the perforated A2 is modelled solid: cut and drill per sheets 8-9. mm.\n    Flat patterns: one DXF per laser part (sheet 10), developed with K = 0.44 and inside radius = thickness; the shop adjusts them to its own bend deduction.\n2. Material: square tube S235JRH (EN 10219-1/-2); round tube Ø25x2 E235 (EN 10305-3); flat bar S275JR (EN 10025-2); sheet DC01 (EN 10130) 1.5 and 2.0;\n    pan aluminium EN AW-5754 H22, 2.0; gel shelf base perforated aluminium 1.5 (Rv5-8). No substitution of section or thickness without written approval.\n    Material certificates EN 10204 type 2.2.\n3. Welding MIG/MAG, wire ISO 14341-A G3Si1 Ø0.8, Ar/CO2. Fillet a=1.5 throughout (every joint has a 1.5 tube wall or sheet of 2 or less); every accessible side (flush faces filled\n    and ground); stitch welds on sheet seams as drawn. Order: under-frame upside down → caster bars → tray → divider bars (to the tray) → side ladders (posts, rails,\n    cage long) stood on, square and plumb → far crossbars → divider mid bars → gel shelf → top longs → handles. Crate box bolts on after paint.\n    Weld quality ISO 5817 level C (level D on joints hidden after assembly); welders qualified to ISO 9606-1 or equivalent.\n4. Tolerances: ISO 2768-mK and ISO 13920-BF unless stated. Critical: board slots 42 +2/-0 (the bays, 179 nominal, take the remainder), clear length between posts\n    1270 +2/-0, diagonals within 3 at every level, caster-bar undersides coplanar within 1 (a rocking cart is a reject). ISO 8015 applies. Laser-cut parts ISO 9013-341.\n5. Every closed tube vented Ø5 before coating (sheet 9); open tube ends capped with 1.5 plates (K1/K2, sheet 8). Deburr all cut edges; break flat-bar edges.\n6. Finish: blast Sa 2½ or spray phosphate (immersion only if every closed tube gets a second vent at the far end), then exterior polyester powder, black hammer (martelé);\n    else RAL 9005 exterior fine texture. 70-90 µm. Mask M10/M6 threads and caster seats (zinc-rich primer on the seats before fitting). Aluminium pan and shelf base\n    coated separately (chromate-free conversion + same powder) and riveted on after coating, the shelf base first; sealant bead between the pan and the steel.\n    Corrosivity category C3 (ISO 12944-2). Checks: film thickness, 5 readings per part (ISO 19840 method); cross-cut adhesion ISO 2409 class 0-1 on a test panel coated with the cart.\n7. Casters, bolts, rivets: per sheet 8, bought by the shop (quote also without casters: the client may supply them). Have the casters before drilling the caster bars.\n    A second set of 200 mm casters (C3/C4, set-up B, same hole pattern) is optional and quoted separately.\n8. Build only what is drawn: no gussets, extra rails, brackets or accessory mounts. Questions on the drawings go to the client in writing.\n9. Inspection: the shop fills in and signs the inspection record (CB4-012) at its hold points: fit-up before welding, before coating, before delivery.",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "4 Nov 2026",
+  "raw": "4 Nov 2026",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "First issue, for quotation",
+  "raw": "First issue, for quotation",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Edoardo de Armas",
+  "raw": "Edoardo de Armas",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Rev",
+  "raw": "Rev",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Date",
+  "raw": "Date",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Description",
+  "raw": "Description",
+  "sheet": "ga_sheet.py"
+ },
+ {
+  "en": "Drawn / approved",
+  "raw": "Drawn / approved",
+  "sheet": "ga_sheet.py"
+ }
+]

@@ -1,0 +1,492 @@
+[
+ {
+  "en": "4x4 FLAG CART — DIVIDERS — REV 01",
+  "raw": "4x4 FLAG CART — DIVIDERS — REV 01",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "Three 16x16x1.5 bars at the push face (behind the 25 stopper wall), floor to 14.5 under the top of the cage longs (under the gel-shelf tie and base plate), and one 16x16 horizontal bar per line at the upper-rail level, from the mouth bar to the upper far crossbar. No floor or top strips. E: the stacks are held at the mouth and at 2/3 height, like the side rails; the floor is bare. All mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27. Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "raw": "Three 16x16x1.5 bars at the push face (behind the 25 stopper wall), floor to 14.5 under the top of the cage longs (under the gel-shelf tie and base plate), and one 16x16 horizontal bar per line at the upper-rail level, from the mouth bar to the upper far crossbar. No floor or top strips.\nE: the stacks are held at the mouth and at 2/3 height, like the side rails; the floor is bare.\nAll mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27. Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "MOUTH, from the push end (side A left), loaded: 14 flags per bay, a board per slot",
+  "raw": "MOUTH, from the push end (side A left), loaded: 14 flags per bay, a board per slot",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "bays 179 / 42 / 42 / 179, bars 16 (sum 490); bar centres 58 apart",
+  "raw": "bays 179 / 42 / 42 / 179, bars 16 (sum 490); bar centres 58 apart",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "1257.5 bar, floor to 13 under the cage-long top",
+  "raw": "1257.5 bar, floor to 13 under the cage-long top",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "1219 flag (26.5 spare under the gel bed bars at z 1272.5; lift the mouth end only to clear the 25 stopper)",
+  "raw": "1219 flag (26.5 spare under the gel bed bars at z 1272.5; lift the mouth end only to clear the 25 stopper)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "1067 board (yoke off)",
+  "raw": "1067 board (yoke off)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "board 32 thick in a 42 slot: 10 play",
+  "raw": "board 32 thick in a\n42 slot: 10 play",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "14 flags x 12.5 = 175 in 179: 4 play",
+  "raw": "14 flags x 12.5 = 175\nin 179: 4 play",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "810 floor to mid bar underside (= upper rail)",
+  "raw": "810 floor to mid bar underside (= upper rail)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "PLAN AT THE UPPER-RAIL LEVEL: mouth bars, mid bars to the far crossbar, side rails",
+  "raw": "PLAN AT THE UPPER-RAIL LEVEL: mouth bars, mid bars to the far crossbar, side rails",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "mid bars x 18-1315 (1297), to the inner face of the upper far crossbar",
+  "raw": "mid bars x 18-1315 (1297), to the inner face of the upper far crossbar",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "bars behind the 25 stopper wall, x 2-18 (2 back from the push face: E, a consequence of the wall), y 204 / 262 / 320 from side A (+16)",
+  "raw": "bars behind the 25 stopper wall, x 2-18 (2 back from the push face: E, a consequence of the wall), y 204 / 262 / 320 from side A (+16)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "mid bars welded to the mouth bar and to the far crossbar; the floor stays bare",
+  "raw": "mid bars welded to the mouth bar and to the far crossbar; the floor stays bare",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "LONG SECTION through slot 1 (y = 241), board in the slot; bar and mid bar beyond",
+  "raw": "LONG SECTION through slot 1 (y = 241), board in the slot; bar and mid bar beyond",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "1257.5 floor to bar top",
+  "raw": "1257.5 floor to bar top",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "810 floor to mid bar underside",
+  "raw": "810 floor to mid bar underside",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "mid bars x 18-1315",
+  "raw": "mid bars x 18-1315",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "bar foot: a=1.5 fillet on three sides to the floor (over the end tube) + two 25-tall vertical fillets bar-to-stopper wall; mid bar: top and bottom fillets + corner seams to the mouth bar, top + both side fillets to the far crossbar (no weld under it); heads tied before first use (comb until the gel shelf)",
+  "raw": "bar foot: a=1.5 fillet on three sides to the floor (over the end tube)\n+ two 25-tall vertical fillets bar-to-stopper wall; mid bar: top and bottom\nfillets + corner seams to the mouth bar, top + both side fillets to the far\ncrossbar (no weld under it); heads tied before first use (comb until the gel shelf)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "DIVIDER MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "raw": "DIVIDER MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "x 2-18 (behind the stopper wall at the push face, over the end tube), y 204 / 262 / 320 (+16), z 27-1284.5",
+  "raw": "x 2-18 (behind the stopper wall at the push face, over the end tube), y 204 / 262 / 320 (+16), z 27-1284.5",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "P: 16x16 stock, 58 c/c. Heads at z 1284.5 under the gel-shelf tie (E); cut 1256 + 1.5 cap",
+  "raw": "P: 16x16 stock, 58 c/c.  Heads at z 1284.5 under the gel-shelf tie (E); cut 1256 + 1.5 cap",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "Mid bars (3)",
+  "raw": "Mid bars (3)",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "x 18-1315, z 837-853 (810 above the floor = upper rail bottom), same y as the bars",
+  "raw": "x 18-1315, z 837-853 (810 above the floor = upper rail bottom), same y as the bars",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "E: flags held at 2/3 height, boards at 76 %; to the mouth bar and the upper far crossbar",
+  "raw": "E: flags held at 2/3 height, boards at 76 %; to the mouth bar and the upper far crossbar",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "Dividers: 5.2 kg of steel. Fit check run on the model: 28 flags (12.5 thick, 4 play per bay) and two 1067 boards (32 thick, 10 play per slot) with zero clashes.",
+  "raw": "Dividers: 5.2 kg of steel.  Fit check run on the model: 28 flags (12.5 thick, 4 play per bay) and two 1067 boards (32 thick, 10 play per slot) with zero clashes.",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "NOTES. Bars and mid bars are one assembly on the divider lines; the mid bars tie into the upper far crossbar and nothing else touches the posts or side rails. DATUM side A (tray wall outer face). TOLERANCES: the SLOTS are the toleranced feature: 42 +2/-0 bar face to bar face, gauged between the mouth bars at floor, mid-bar and top level and between the mid bars at x 660 and 1300; bar positions y 204 / 262 / 320 within 1 of the datum; the bays take the remainder (179 nominal between the bar and the cage long at the top; 202 between the bar and the tray wall at flag height). Acceptance (shop gauges): a 177 go-bar passes each bay and a 42 go / 44.1 no-go gauge each slot, at floor, mid-bar and top level. Bars plumb within 1 across the cart (y) and 3 along it (x); mid bars straight within 1 sideways and 3 vertically over 1297, any vertical bow set upward. BUILD: the three bars are welded to the TRAY BEFORE THE POSTS, with the tray on the under-frame (an open table; base note 11): foot a=1.5 (leg 2) on three sides to the 2.0 floor over the end tube + two 25-tall vertical fillets bar-to-stopper wall, the foot's push corner chamfered 3x45 to clear the fold radius; a plywood comb (58 c/c) holds the pitch. Mid bars AFTER the cage and the far crossbar, BEFORE the gel far plate and the tie: cut to fit (nominal 1297), top + bottom fillets and corner seams to the mouth bar, top + both side fillets to the crossbar (its bottom is flush with the crossbar's bottom edge: no weld there; where a 42 slot blocks the torch use TIG or a slim nozzle, or the top fillet alone), outer-middle-outer in short runs. Bars cut 1.5 short, capped 16x16x1.5 flush, R1; Ø5 vent on the side-A face of each bar 50 above the floor and of each mid bar 50 from the mouth. The bar heads (1284.5, 14.5 under the cage-long tops: the gel-shelf tie and base plate lie on them) are tied at the gel-shelf stage; until then a sacrificial 16x16 comb (shop offcut) is tacked across them and the cart is not used (a sideways knock on a free head bends the bar). Do not steer or lift the cart by the divider. Bars 2 back from the push face, behind the stopper wall.",
+  "raw": "NOTES.  Bars and mid bars are one assembly on the divider lines; the mid bars tie into the upper far crossbar and nothing else touches the posts or side rails. DATUM side A (tray wall outer face). TOLERANCES: the SLOTS are the toleranced\nfeature: 42 +2/-0 bar face to bar face, gauged between the mouth bars at floor, mid-bar and top level and between the mid bars at x 660 and 1300; bar positions y 204 / 262 / 320 within 1 of the datum; the bays take the remainder (179\nnominal between the bar and the cage long at the top; 202 between the bar and the tray wall at flag height). Acceptance (shop gauges): a 177 go-bar passes each bay and a 42 go / 44.1 no-go gauge each slot, at floor, mid-bar and top level.\nBars plumb within 1 across the cart (y) and 3 along it (x); mid bars straight within 1 sideways and 3 vertically over 1297, any vertical bow set upward. BUILD: the three bars are welded to the TRAY BEFORE THE POSTS, with the tray on the\nunder-frame (an open table; base note 11): foot a=1.5 (leg 2) on three sides to the 2.0 floor over the end tube + two 25-tall vertical fillets bar-to-stopper wall, the foot's push corner chamfered 3x45 to clear the fold radius; a plywood\ncomb (58 c/c) holds the pitch. Mid bars AFTER the cage and the far crossbar, BEFORE the gel far plate and the tie: cut to fit (nominal 1297), top + bottom fillets and corner seams to the mouth bar, top + both side fillets to the crossbar\n(its bottom is flush with the crossbar's bottom edge: no weld there; where a 42 slot blocks the torch use TIG or a slim nozzle, or the top fillet alone), outer-middle-outer in short runs. Bars cut 1.5 short, capped 16x16x1.5 flush, R1; Ø5\nvent on the side-A face of each bar 50 above the floor and of each mid bar 50 from the mouth. The bar heads (1284.5, 14.5 under the cage-long tops: the gel-shelf tie and base plate lie on them) are tied at the gel-shelf stage; until then a\nsacrificial 16x16 comb (shop offcut) is tacked across them and the cart is not used (a sideways knock on a free head bends the bar). Do not steer or lift the cart by the divider. Bars 2 back from the push face, behind the stopper wall.",
+  "sheet": "divider_sheet.py"
+ },
+ {
+  "en": "4x4 FLAG CART — TOP FRAME + PAN — REV 01",
+  "raw": "4x4 FLAG CART — TOP FRAME + PAN — REV 01",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "Two 25x25 longs lying on the post tops, no end members, and a folded pan 1315 x 527 with a 50 lip riveted on them; nothing under the pan (it spans the 490 between the longs). Pan in 2 mm aluminium 5754 (E, for weight), powder-coated separately and riveted on after the steel is coated. All mm. Model z = 0 at the underside of the under-frame; ground 291 below it. Posts stop at z 1398; pan longs z 1398-1423 (frame sheet); pan floor top z 1425 (1716 AGL), lip top z 1473 (1764 AGL).",
+  "raw": "Two 25x25 longs lying on the post tops, no end members, and a folded pan 1315 x 527 with a 50 lip riveted on them; nothing under the pan (it spans the 490 between the longs).\nPan in 2 mm aluminium 5754 (E, for weight), powder-coated separately and riveted on after the steel is coated.\nAll mm. Model z = 0 at the underside of the under-frame; ground 291 below it. Posts stop at z 1398; pan longs z 1398-1423 (frame sheet); pan floor top z 1425 (1716 AGL), lip top z 1473 (1764 AGL).",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "crate 483 x 330 (fit check)",
+  "raw": "crate 483 x 330\n(fit check)",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "PLAN FROM ABOVE (push end on the left, side A at the bottom; three 19 x 13 in crates ghosted crosswise)",
+  "raw": "PLAN FROM ABOVE  (push end on the left, side A at the bottom; three 19 x 13 in crates ghosted crosswise)",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "1315 pan",
+  "raw": "1315 pan",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "1320 longs, on the post tops",
+  "raw": "1320 longs, on the post tops",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "527 pan",
+  "raw": "527 pan",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "540 over the longs",
+  "raw": "540 over the longs",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "pan x 2.5-1317.5, y 6.5-533.5: 2.5 in from each end, 6.5 in from each side. Rivets: Ø4.8, 9 per side at x 60-1260 (150 c/c), y 17 / 523 (centres), down through the floor into the longs' top walls.",
+  "raw": "pan x 2.5-1317.5, y 6.5-533.5: 2.5 in from each end, 6.5 in from each side.\nRivets: Ø4.8, 9 per side at x 60-1260 (150 c/c), y 17 / 523 (centres), down through the floor into the longs' top walls.",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "crate 483 wide: its rim bears 4 in from each long's inner face",
+  "raw": "crate 483 wide: its rim bears 4 in from each long's inner face",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "CROSS-SECTION at mid-length (x = 660), looking toward the far end",
+  "raw": "CROSS-SECTION at mid-length (x = 660), looking toward the far end",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "25 long",
+  "raw": "25 long",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "50 lip",
+  "raw": "50 lip",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "lip top z 1473 = 1764 AGL",
+  "raw": "lip top z 1473 = 1764 AGL",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "pan floor on the longs' top faces (y 6.5-25 and 515-533.5); rivet centres 17 in from each long's outer face (y 17 / 523): the Ø9.5 dome head clears the lip's inside bend (ends at y 10.5); sealant bead inboard of the rivets",
+  "raw": "pan floor on the longs' top faces (y 6.5-25 and 515-533.5); \nrivet centres 17 in from each long's outer face (y 17 / 523):\nthe Ø9.5 dome head clears the lip's inside bend (ends at y 10.5); sealant bead inboard of the rivets",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "END ELEVATION from the push end: nothing under the pan's ends",
+  "raw": "END ELEVATION from the push end: nothing under the pan's ends",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "the pan stops 2.5 short of the frame ends; its end lips are free: no end member",
+  "raw": "the pan stops 2.5 short of the frame ends; its end lips are free: no end member",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "LONG SECTION on the centre line (y = 270), looking toward side B",
+  "raw": "LONG SECTION on the centre line (y = 270), looking toward side B",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "1315 pan, nothing under it between the post tops",
+  "raw": "1315 pan, nothing under it between the post tops",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "75 long underside to lip top",
+  "raw": "75 long underside to lip top",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "posts stop here",
+  "raw": "posts stop here",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "longs 25x25x1.5 x 1320 on the post tops (frame sheet); the pan's 50 lips run full length on them",
+  "raw": "longs 25x25x1.5 x 1320 on the post tops (frame sheet); the pan's 50 lips run full length on them",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "the gel-shelf far plate's return sits 25 under the pan floor",
+  "raw": "the gel-shelf far plate's return sits 25 under the pan floor",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "TOP FRAME + PAN MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "raw": "TOP FRAME + PAN MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "Pan",
+  "raw": "Pan",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "aluminium 5754 2 mm, folded",
+  "raw": "aluminium 5754 2 mm, folded",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "x 2.5-1317.5, y 6.5-533.5, floor z 1423-1425, lip to 1473",
+  "raw": "x 2.5-1317.5, y 6.5-533.5, floor z 1423-1425, lip to 1473",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "M: 1315 x 527, 50 lip. E: aluminium 5754 for weight",
+  "raw": "M: 1315 x 527, 50 lip.  E: aluminium 5754 for weight",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "z 1398-1423, on the post tops, full length (frame sheet)",
+  "raw": "z 1398-1423, on the post tops, full length (frame sheet)",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "M: two longs, no end members",
+  "raw": "M: two longs, no end members",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "stop at z 1398 under the longs",
+  "raw": "stop at z 1398 under the longs",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "Size",
+  "raw": "Size",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "raw": "Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "Top frame + pan: 4.70 kg (the pan; the longs are counted with the frame). Fit check on the model: three 19 x 13 x 11 in crates crosswise inside the lip, 0 clashes; a 48 in gel roll lies lengthwise (1311 inside).",
+  "raw": "Top frame + pan: 4.70 kg (the pan; the longs are counted with the frame).  Fit check on the model: three 19 x 13 x 11 in crates crosswise inside the lip, 0 clashes; a 48 in gel roll lies lengthwise (1311 inside).",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "NOTES. Pan: 2 mm aluminium 5754 H22, press-brake folded, inside radius 2, corners relief-notched and TIG-welded inside, R5 in plan (eye height); edges deburred, lip top R0.5. At most 10 kg in total on the pan (fabrics, modifiers, gel rolls in light crates; other use limits on sheet 1, note 9): the top is 1764 off the ground; with 30 kg up there the cart tips at about 11° sideways. The pan is not a step; never strap over it. Fixing: the pan goes on AFTER powder coat (the steel is coated; the pan is coated separately: chromate-free conversion + the same powder). Ø4.8 aluminium blind rivets, STAINLESS mandrel, 9 per side at x 60-1260 (150 c/c), y 17 / 523: Ø5 holes drilled through the pan into the tube's top wall (long-series drill, square to the floor), zinc-rich primer in each tube hole, then rivet with an extended or slim nose (the lip stands 50 high, 8.5 from the hole). The two outer rivets at each end, both sides (x 60, 210, 1110, 1260): open the PAN's hole to Ø6 after drilling (aluminium grows 0.3 mm more than steel at the ends over a 45 K swing; the dome head still covers it). Rivet grip range to cover 3.5-5.0. Sealant: an MS-polymer bead on each long's top face between the rivet line and its inner edge (y 22-24 and 516-518), never on the rivet line (it would spoil the rivet grip). Tolerances: pan flat within 2; diagonals within 2; the longs' tops coplanar within 1.5 before the pan goes on. Van check: lip top 1764 AGL — high-roof van rear door (1,840) yes; medium-roof vans (1,748-1,755) no.",
+  "raw": "NOTES.  Pan: 2 mm aluminium 5754 H22, press-brake folded, inside radius 2, corners relief-notched and TIG-welded inside, R5 in plan (eye height); edges deburred, lip top R0.5. At most 10 kg in total on the pan (fabrics, modifiers, gel rolls\nin light crates; other use limits on sheet 1, note 9): the top is 1764 off the ground; with 30 kg up there the cart tips at about 11° sideways. The pan is not a step; never strap over it. Fixing: the pan goes on AFTER powder coat (the steel\nis coated; the pan is coated separately: chromate-free conversion + the same powder). Ø4.8 aluminium blind rivets, STAINLESS mandrel, 9 per side at x 60-1260 (150 c/c), y 17 / 523: Ø5 holes drilled through the pan into the tube's top wall\n(long-series drill, square to the floor), zinc-rich primer in each tube hole, then rivet with an extended or slim nose (the lip stands 50 high, 8.5 from the hole). The two outer rivets at each end, both sides (x 60, 210, 1110, 1260): open\nthe PAN's hole to Ø6 after drilling (aluminium grows 0.3 mm more than steel at the ends over a 45 K swing; the dome head still covers it). Rivet grip range to cover 3.5-5.0. Sealant: an MS-polymer bead on each long's top face between the\nrivet line and its inner edge (y 22-24 and 516-518), never on the rivet line (it would spoil the rivet grip). Tolerances: pan flat within 2; diagonals within 2; the longs' tops coplanar within 1.5 before the pan goes on.  Van check: lip top\n1764 AGL — high-roof van rear door (1,840) yes; medium-roof vans (1,748-1,755) no.",
+  "sheet": "pan_sheet.py"
+ },
+ {
+  "en": "4x4 FLAG CART — HANDLES — REV 01",
+  "raw": "4x4 FLAG CART — HANDLES — REV 01",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "Two tall loop handles in Ø25x2 round tube on the push faces of the push posts: outer 380 tall x 76 reach, straight legs into the post and a long vertical grip, bends R45 on the centreline. E: tall loop. Grip 967-1347 AGL on the 291 casters, centred on 1157 AGL so the push height suits most crew and taller crew get more grip. All mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27; x negative = in front of the push face. Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "raw": "Two tall loop handles in Ø25x2 round tube on the push faces of the push posts: outer 380 tall x 76 reach, straight legs into the post and a long vertical grip, bends R45 on the centreline.\nE: tall loop. Grip 967-1347 AGL on the 291 casters, centred on 1157 AGL so the push height suits most crew and taller crew get more grip.\nAll mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27; x negative = in front of the push face. Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "PUSH-END ELEVATION (from the front, side A on the left)",
+  "raw": "PUSH-END ELEVATION (from the front, side A on the left)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "540 over the posts",
+  "raw": "540 over the posts",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "380 outer",
+  "raw": "380 outer",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "top z 1056 = 1347 AGL",
+  "raw": "top z 1056 = 1347 AGL",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "upper leg c/l z 1043.5",
+  "raw": "upper leg c/l z 1043.5",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "lower leg c/l z 688.5",
+  "raw": "lower leg c/l z 688.5",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "underside z 676 = 967 AGL",
+  "raw": "underside z 676 = 967 AGL",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "side rails behind, dashed (frame sheet)",
+  "raw": "side rails behind, dashed (frame sheet)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "divider mouth bars (dividers sheet)",
+  "raw": "divider mouth bars (dividers sheet)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "grip bar Ø25 on each post's centre line (y 12.5 / 527.5)",
+  "raw": "grip bar Ø25 on each post's centre line (y 12.5 / 527.5)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "SIDE ELEVATION, post A: handle profile",
+  "raw": "SIDE ELEVATION, post A: handle profile",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "76 outer reach",
+  "raw": "76 outer reach",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "18.5 straight leg",
+  "raw": "18.5 straight leg",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "265 straight grip",
+  "raw": "265 straight grip",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "two 90° bends R45 on the centre line",
+  "raw": "two 90° bends R45 on the centre line",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "finger clearance 51 to the post face",
+  "raw": "finger clearance 51 to the post face",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "legs cut square to the post's push face; welds: joint detail",
+  "raw": "legs cut square to the post's push face;\nwelds: joint detail",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "leg c/l z 1043.5",
+  "raw": "leg c/l z 1043.5",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "leg c/l z 688.5",
+  "raw": "leg c/l z 688.5",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "PLAN: handles on the posts' push faces",
+  "raw": "PLAN: handles on the posts' push faces",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "over the handles the cart is 1396 long",
+  "raw": "over the handles the cart is 1396 long",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "JOINT: leg end on the post's push face",
+  "raw": "JOINT: leg end on the post's push face",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "Ø25 leg end (dashed) on the 25 post face: the flat is ~19, the tube sits over the corner radii",
+  "raw": "Ø25 leg end (dashed) on the 25 post face:\nthe flat is ~19, the tube sits over the corner radii",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "top and bottom: fillet a=1.5",
+  "raw": "top and bottom:\nfillet a=1.5",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "sides: flare welds on the corner radii",
+  "raw": "sides: flare welds\non the corner radii",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "MIG 0.8 short arc (or TIG), low heat: the post wall is 1.5. Leg c/l on the post c/l ±0.5.",
+  "raw": "MIG 0.8 short arc (or TIG), low heat:\nthe post wall is 1.5. Leg c/l on the post c/l ±0.5.",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "HANDLE MEMBERS (read from the model)",
+  "raw": "HANDLE MEMBERS (read from the model)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "Loop handles (2)",
+  "raw": "Loop handles (2)",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "round tube Ø25x2 E235, cold-bent R45",
+  "raw": "round tube Ø25x2 E235, cold-bent R45",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "443 developed",
+  "raw": "443 developed",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "push faces of the push posts, y 12.5 / 527.5; legs at z 688.5 / 1043.5 c/l (outer 676-1056), reach 63.5 c/l",
+  "raw": "push faces of the push posts, y 12.5 / 527.5; legs at z 688.5 / 1043.5 c/l (outer 676-1056), reach 63.5 c/l",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "E: tall loop, 380 x 76 outer",
+  "raw": "E: tall loop, 380 x 76 outer",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "Handles: 1.01 kg. Over the handles the cart is 1396 long. Fit check on the model: 28 flags + 2 boards, 0 clashes; the handles are outside the mouth (y 0-25 / 515-540; first flag at y 28.5).",
+  "raw": "Handles: 1.01 kg.  Over the handles the cart is 1396 long.  Fit check on the model: 28 flags + 2 boards, 0 clashes; the handles are outside the mouth (y 0-25 / 515-540; first flag at y 28.5).",
+  "sheet": "handles_sheet.py"
+ },
+ {
+  "en": "NOTES. Ø25x2 E235 tube (EN 10305-3; S235JRH EN 10219 if stocked), cold-bent R45 on the centre line (R40-50 acceptable: keep the 380 x 76 outer and adjust the straights; mandrel or compression former, no wrinkles or flats); developed length 443 on the centre line: bend from a 600 length and trim both legs square to the post's push face (0.5 gap max). Welds per the joint detail. Ø5 vent on the underside of the lower leg (drains). Both handles at the same height ±1, square to the face ±1°, on the posts' centre lines ±0.5; grip bars vertical within 1. Weld after the cage is square; powder-coated with the cart. The push end is open (no gate): no holes in the push posts other than the Ø5 vent (sheet 9). Load: 500 N pulled at mid-grip = 58 MPa in the grip bar (taken as a simple span, conservative), 21 MPa in each leg, 16 MPa in the leg welds; a 500 N lift (kerb) gives the same leg figures. S235: fine.",
+  "raw": "NOTES.  Ø25x2 E235 tube (EN 10305-3; S235JRH EN 10219 if stocked), cold-bent R45 on the centre line (R40-50 acceptable: keep the 380 x 76 outer and adjust the straights; mandrel or compression former, no wrinkles or flats); developed\nlength 443 on the centre line: bend from a 600 length and trim both legs square to the post's push face (0.5 gap max). Welds per the joint detail. Ø5 vent on the underside of the lower leg (drains). Both handles at the same height ±1,\nsquare to the face ±1°, on the posts' centre lines ±0.5; grip bars vertical within 1. Weld after the cage is square; powder-coated with the cart. The push end is open (no gate): no holes in the push posts other than the Ø5 vent (sheet\n9). Load: 500 N pulled at mid-grip = 58 MPa in the grip bar (taken as a simple span, conservative), 21 MPa in each leg, 16 MPa in the leg welds; a 500 N lift (kerb) gives the same leg figures. S235: fine.",
+  "sheet": "handles_sheet.py"
+ }
+]

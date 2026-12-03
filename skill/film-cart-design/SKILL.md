@@ -1,6 +1,6 @@
 ---
-name: film-cart-design
-description: Use whenever designing, modelling, reviewing, drawing, specifying, pricing, testing or discussing film, TV or photo-studio equipment carts or their accessories (4x4 flag carts, grip, C-stand, taco, crate and set-box carts, head, cable and LED carts, camera, DIT, sound and video carts, Magliner conversions, the Backstage G-01 MINI and Edo's replica of it), or the gear they carry when sizing, loading or transporting a cart. Holds the industry's history and every maker's lines model by model (what each cart carries and why, its design system, its flaws and what crews say and modify), engineering rules for casters, stability, structure, thin-wall joints, fatigue, ergonomics and transport, how carts fail, are tested and maintained, industrial-design language and fabrication techniques, gear sizes and weights, and Edo's project rules.
+name: "film-cart-design"
+description: "Use whenever designing, modelling, reviewing, drawing, specifying, pricing, testing or discussing film, TV or photo-studio equipment carts or their accessories (4x4 flag carts, grip, C-stand, taco, crate and set-box carts, head, cable and LED carts, camera, DIT, sound and video carts, Magliner conversions, the Backstage G-01 MINI and Edo's replica of it), or the gear they carry when sizing, loading or transporting a cart. Holds the industry's history and every maker's lines model by model (what each cart carries and why, its design system, its flaws and what crews say and modify), engineering rules for casters, stability, structure, thin-wall joints, fatigue, ergonomics and transport, how carts fail, are tested and maintained, industrial-design language and fabrication techniques, gear sizes and weights, and Edo's project rules."
 ---
 
 # Film cart design
@@ -204,13 +204,13 @@ Detail: `claude/euro-american-cart-brief.md`.
   - Industry interfaces; an open working face.
 - **Europe's hard limits** (at the loaded overall size):
   - Height ≤ 1,600 for any 3.5 t van with a standard rear door; up to ~1,750 only in high-roof vans.
-  - Length ≤ 1,395 for EN 81-70 Type 2 lifts (1,100 x 1,400); ≤ ~1,265–1,295 for Type 1 (1,000 x 1,300) and Spain's CTE small car (1.00 x 1.30, ~970 x 1,270 net of finishes). Turning doesn't help.
+  - Length ≤ 1,395 for EN 81-70 Type 2 lifts (1,100 x 1,400); ≤ ~1,265–1,295 for Type 1 (1,000 x 1,300) and Spain's CTE small car from 21 Feb 2025 (1.00 x 1.30, ~970 x 1,270 net of finishes). Most existing Spanish small accessible lifts were built to the earlier CTE: 1.00 x 1.25, ~1,220 net; older buildings can be ~0.90 x 1.20 (practice). Turning doesn't help.
   - Width ≤ 560 (540 preferred) for 725 leaves.
   - Cart + load + one grip within a 450 / 630 kg lift.
   - Beat the steel Minis' 62–82 kg (target ≤ 50–55 kg, *inference*).
   - Euro containers alongside US crates; 1,200 frames alongside 1,219.
 - **Seven collisions:**
-  1. Capacity against footprint: a pinned 4x4 is 1,380–1,435 along the cart, so Type 1 lifts need pins down or up. First `cartlab` concept (14 Nov 2026): 1,200 frames, pins down, 20 posts give 1,265 loaded, Type 1 +35, CTE small car +5 (marginal); 1,219 frames fail the CTE car. A direction to mock up, not a design.
+  1. Capacity against footprint: a pinned 4x4 is 1,380–1,435 along the cart, so Type 1 lifts need pins down or up. First `cartlab` concept (14 Nov 2026): 1,200 frames, pins down, 20 posts give 1,265 loaded, Type 1 +35, post-2025 CTE small car +5 (marginal), pre-2025 CTE car −45 (fails); 1,219 frames fail both CTE cars. A direction to mock up, not a design.
   2. Strength against weight: steel chassis and ladders, aluminium pans and shelves.
   3. Welded toughness against shipping: welded sub-assemblies, captive bolts.
   4. One cart per job against one van: one chassis, swappable bodies.

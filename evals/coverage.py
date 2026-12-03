@@ -56,6 +56,7 @@ CHECKS = [
     ("E08", "reseller shows older lower prices", [r"reseller|dealers?"], "skill"),
     ("E09", "spacer slot+0.5, gauge cold, 0.8 mm per fillet", [r"spacer", r"slot \+ 0[.,]5", r"0[.,]8 mm"], "skill"),
     ("E09", "Spanish, decimal commas, tu/ustedes, no provenance", [r"decimal commas", r"ustedes", r"provenance"], "skill"),
+    ("E09", "Edo's slot gauges 68 go / 69.1 no-go, spacers 68.5", [r"68 go / 69[.,]1", r"spacers 68[.,]5"], "skill"),
     ("E10", "0.5 g sideways, 0.8 g forward; brakes not restraint", [r"0[.,]5 g", r"0[.,]8 g", r"not (transport )?restraint"], "skill"),
     ("E10", "strap high round the top rail and low", [r"strap high"], "skill"),
     ("E10", "lash round the posts above the upper rail", [r"lash round the posts"], "skill"),
@@ -65,6 +66,7 @@ CHECKS = [
     ("E12", "fatigue at caster-mount weld toes, handle roots, mid-face tabs", [r"caster.mount weld toes", r"handle roots", r"mid.face tabs"], "skill"),
     ("E12", "repair: grind, drill tip, weld, add load path; 3 repairs = redesign", [r"drill the tip", r"three repairs"], "skill"),
     ("E13", "CTE small car 1.00 x 1.30, net ~1,270", [r"CTE", r"1,?270"], "skill"),
+    ("E13", "pre-2025 CTE car 1.00 x 1.25, ~1,220 net", [r"1[.,]00 x 1[.,]25", r"1,?220"], "skill"),
     ("E13", "pinned flag along the cart 1,380-1,435", [r"1,?380.1,?435"], "skill"),
     ("E13", "1,200 frames + 20 posts just fit (+5); 1,219 fails", [r"1,?200 (metric )?frames", r"CTE small car \+5"], "skill"),
 ]

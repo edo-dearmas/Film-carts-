@@ -1,0 +1,1236 @@
+{
+ "params": {
+  "rev": "AD",
+  "top_t": 1.5,
+  "retain_rod": false,
+  "mouth_bar": {
+   "sec": [
+    25,
+    12
+   ],
+   "zc": 583,
+   "gap": 1,
+   "keeper": [
+    15,
+    5
+   ],
+   "cap": 15,
+   "back": 25,
+   "mag": [
+    10,
+    4.5
+   ],
+   "catch_mag": [
+    13,
+    4.5
+   ],
+   "catch_x": -7,
+   "park_z": 200,
+   "park_proud": 0.8,
+   "stop": [
+    50,
+    3,
+    200
+   ],
+   "stop_lap": 19,
+   "pivot": {
+    "hole": 10.3,
+    "sleeve": [
+     10,
+     7
+    ],
+    "rivnut": [
+     9,
+     13,
+     1.0,
+     11
+    ],
+    "bolt": [
+     6,
+     25
+    ],
+    "head": [
+     10.5,
+     3.3
+    ],
+    "washer": [
+     18,
+     1.6
+    ]
+   }
+  },
+  "flag_gate": false,
+  "gate_magnet": [
+   300,
+   16,
+   5
+  ],
+  "gate_z": 725,
+  "gate_sec": [
+   20,
+   40,
+   2.0
+  ],
+  "catch_tabs": false,
+  "far_module": null,
+  "combo_slots": 3,
+  "combo_pitch": 165,
+  "combo_slot_w": 44,
+  "acc_box": false,
+  "box_depth": 120,
+  "box_h": [
+   420,
+   620
+  ],
+  "top_pins": false,
+  "far_stations": [
+   85,
+   455
+  ],
+  "side_stations": [
+   160,
+   530,
+   790,
+   1160
+  ],
+  "bumpers": false,
+  "bumper_t": 20,
+  "L": 1320,
+  "W": 540,
+  "H": 1299,
+  "gel_rise": 90,
+  "gel_tubes": [
+   90,
+   75,
+   75,
+   75,
+   75,
+   75
+  ],
+  "gel_shelf": true,
+  "gel_lanes": 6,
+  "cord_d": 4,
+  "far_plate_t": 1.5,
+  "roll_d": 50,
+  "gel_wall": 3.0,
+  "gel_len": 1286,
+  "gel_bed_x": [
+   380,
+   685,
+   990
+  ],
+  "gel_base": 1.5,
+  "gel_bar_in": [
+   15,
+   5,
+   11.5
+  ],
+  "far_plate_return": 10,
+  "gel_gate": false,
+  "gel_lane_cords": false,
+  "gel_mouth_cord": null,
+  "gel_tie": [
+   30,
+   5
+  ],
+  "gel_tie_flush": true,
+  "gel_anchor": null,
+  "ground": 294,
+  "base_h": 25,
+  "base_w": 25,
+  "base_t": 1.5,
+  "end_h": 25,
+  "cross_x": [
+   343,
+   700,
+   1057
+  ],
+  "caster_bar": [
+   175,
+   6,
+   0
+  ],
+  "caster_plate_rigid": [
+   175,
+   140
+  ],
+  "caster_bar_in": true,
+  "caster_notch_clear": 0.5,
+  "caster_nut": [
+   14,
+   6.5
+  ],
+  "caster_nut_hole": 10.6,
+  "tube": 25,
+  "tube_t": 1.5,
+  "div": 16,
+  "div_t": 1.5,
+  "div_rod": false,
+  "div_strip": null,
+  "div_style": "griphouse",
+  "divider_mid": [
+   837
+  ],
+  "divider_post_x": [],
+  "hdpe": false,
+  "tray": true,
+  "tray_t": 2.0,
+  "tray_rim": 50,
+  "tray_push_rim": 0,
+  "div_setback": 2,
+  "tray_plug": {
+   "x": [
+    14,
+    1306
+   ],
+   "y": [
+    115,
+    241,
+    299,
+    425
+   ],
+   "d": 8
+  },
+  "cross_flat": true,
+  "under_box": {
+   "depth": 192,
+   "t": 1.5,
+   "lip": 20,
+   "hem": 8,
+   "tab": 18,
+   "play": 5,
+   "strap": [
+    20,
+    3
+   ],
+   "bolt_y": [
+    100,
+    440
+   ],
+   "tether": 20,
+   "end_clear": 1,
+   "guide_clear": 3,
+   "drains": false,
+   "bungee": true
+  },
+  "far_plate_foot": true,
+  "divider_tie": false,
+  "far_lip": true,
+  "floor_t": 1.5,
+  "wear_t": 3,
+  "pan": [
+   1315,
+   527,
+   50,
+   2.0
+  ],
+  "pan_alu": true,
+  "gel_bar": [
+   30,
+   3
+  ],
+  "rod_sleeve": true,
+  "rod_z": 760,
+  "pan_supports": [],
+  "cups_out": true,
+  "caster_bolt_clear": 12,
+  "floor_drain": null,
+  "plate_drain": 8,
+  "hdpe_split": true,
+  "hdpe_gap": 6,
+  "rivnut_x": [
+   60,
+   330,
+   600,
+   690,
+   960,
+   1230
+  ],
+  "crate": [
+   483,
+   330,
+   280
+  ],
+  "n_crates": 3,
+  "dring_x": [],
+  "dring": [
+   10,
+   50,
+   60
+  ],
+  "rail_z": [
+   570.5,
+   837
+  ],
+  "rail_rhs": [
+   25,
+   25,
+   1.5
+  ],
+  "rail_flat": [
+   25,
+   5
+  ],
+  "far_upper_h": 50,
+  "far_upper_dz": -12.5,
+  "far_tabs": null,
+  "top_longs_only": true,
+  "show_load": false,
+  "flag_t": 12.5,
+  "flag_clear": 4,
+  "mirror": [
+   1067,
+   32
+  ],
+  "mirror_lining": 2,
+  "bays": [
+   153,
+   68,
+   68,
+   153
+  ],
+  "far_end_rails": true,
+  "push_end_rails": false,
+  "wheelbase": 1078,
+  "track": 406,
+  "caster_x_push": 117,
+  "wheel_d": 260,
+  "wheel_w": 85,
+  "caster_plate": [
+   175,
+   140,
+   5
+  ],
+  "caster_holes": [
+   140,
+   105
+  ],
+  "pad": [
+   125,
+   110,
+   6
+  ],
+  "handle_z": [
+   688.5,
+   1043.5
+  ],
+  "handle_out": 63.5,
+  "handle_d": 25,
+  "handle_r": 45,
+  "push_upright_t": 1.5
+ },
+ "parts": [
+  {
+   "name": "Under-frame long A",
+   "group": "base",
+   "section": "Sq tube 25x25x1.5, slotted 175 x 6 at each axle for the let-in caster bar",
+   "length": 1320,
+   "mass": 1.3201,
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    1320.0,
+    25.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame long B",
+   "group": "base",
+   "section": "Sq tube 25x25x1.5, slotted 175 x 6 at each axle for the let-in caster bar",
+   "length": 1320,
+   "mass": 1.3201,
+   "bbox": [
+    0.0,
+    515.0,
+    0.0,
+    1320.0,
+    540.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame end push",
+   "group": "base",
+   "section": "Sq tube 25x25x1.5",
+   "length": 490,
+   "mass": 0.5424,
+   "bbox": [
+    0.0,
+    25.0,
+    0.0,
+    25.0,
+    515.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame end far",
+   "group": "base",
+   "section": "Sq tube 25x25x1.5",
+   "length": 490,
+   "mass": 0.5424,
+   "bbox": [
+    1295.0,
+    25.0,
+    0.0,
+    1320.0,
+    515.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame cross bar 1",
+   "group": "base",
+   "section": "Flat bar 25x5 on edge (practice, not on the original)",
+   "length": 490,
+   "mass": 0.4808,
+   "bbox": [
+    340.5,
+    25.0,
+    0.0,
+    345.5,
+    515.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame cross bar 2",
+   "group": "base",
+   "section": "Flat bar 25x5 on edge (practice, not on the original)",
+   "length": 490,
+   "mass": 0.4808,
+   "bbox": [
+    697.5,
+    25.0,
+    0.0,
+    702.5,
+    515.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-frame cross bar 3",
+   "group": "base",
+   "section": "Flat bar 25x5 on edge (practice, not on the original)",
+   "length": 490,
+   "mass": 0.4808,
+   "bbox": [
+    1054.5,
+    25.0,
+    0.0,
+    1059.5,
+    515.0,
+    25.0
+   ]
+  },
+  {
+   "name": "Under-floor box",
+   "group": "plate",
+   "section": "Sheet 1.5 mm folded tray, open on both long sides with a 20 lip (hemmed 8) each side: 707 x 540 x 192 outside, 704 x 537 x 190.5 clear; end-wall tabs 18 tall bolted M6 to bars 1 and 3, 4 x \u00d88 bungee holes",
+   "length": null,
+   "mass": 7.5563,
+   "bbox": [
+    346.5,
+    0.0,
+    -192.0,
+    1053.5,
+    540.0,
+    18.0
+   ]
+  },
+  {
+   "name": "Under-floor box guide",
+   "group": "base",
+   "section": "Sq tube 16x16x1.5, across the box floor, 3 clear of the hems at each end, ends capped, stitched to the floor",
+   "length": 528.0,
+   "mass": 0.3606,
+   "bbox": [
+    692.0,
+    6.0,
+    -190.5,
+    708.0,
+    534.0,
+    -174.5
+   ]
+  },
+  {
+   "name": "Under-floor box strap",
+   "group": "base",
+   "section": "Flat 20x3, from the guide up the push face of bar 2, welded to the guide, M6 to the bar: takes the floor's mid-span",
+   "length": 194.5,
+   "mass": 0.0905,
+   "bbox": [
+    694.5,
+    260.0,
+    -174.5,
+    697.5,
+    280.0,
+    20.0
+   ]
+  },
+  {
+   "name": "Under-floor box weld nuts (5)",
+   "group": "base",
+   "section": "M6 weld nuts on the outer faces of bars 1 and 3 (2 each) and the far face of bar 2 (1), tacked before the tray goes on",
+   "length": null,
+   "mass": 0.0116,
+   "bbox": [
+    335.5,
+    95.0,
+    4.0,
+    1064.5,
+    445.0,
+    14.0
+   ]
+  },
+  {
+   "name": "Tray (floor + rim)",
+   "group": "plate",
+   "section": "Sheet 2.0 mm folded: floor 1320 x 540, 50 mm walls on both sides + the far end, open at the push end, no holes",
+   "length": null,
+   "mass": 13.508,
+   "bbox": [
+    0.0,
+    0.0,
+    25.0,
+    1320.0,
+    540.0,
+    77.0
+   ]
+  },
+  {
+   "name": "Upright push A",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1339,
+   "mass": 1.4804,
+   "bbox": [
+    0.0,
+    0.0,
+    25.0,
+    25.0,
+    25.0,
+    1364.0
+   ]
+  },
+  {
+   "name": "Upright push B",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1339,
+   "mass": 1.4821,
+   "bbox": [
+    0.0,
+    515.0,
+    25.0,
+    25.0,
+    540.0,
+    1364.0
+   ]
+  },
+  {
+   "name": "Upright far A",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1339,
+   "mass": 1.4821,
+   "bbox": [
+    1295.0,
+    0.0,
+    25.0,
+    1320.0,
+    25.0,
+    1364.0
+   ]
+  },
+  {
+   "name": "Upright far B",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1339,
+   "mass": 1.4821,
+   "bbox": [
+    1295.0,
+    515.0,
+    25.0,
+    1320.0,
+    540.0,
+    1364.0
+   ]
+  },
+  {
+   "name": "Gel deck frame long A",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    0.0,
+    1274.0,
+    1295.0,
+    25.0,
+    1299.0
+   ]
+  },
+  {
+   "name": "Gel deck frame long B",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    515.0,
+    1274.0,
+    1295.0,
+    540.0,
+    1299.0
+   ]
+  },
+  {
+   "name": "Top long A",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1320,
+   "mass": 1.461,
+   "bbox": [
+    0.0,
+    0.0,
+    1364.0,
+    1320.0,
+    25.0,
+    1389.0
+   ]
+  },
+  {
+   "name": "Top long B",
+   "group": "frame",
+   "section": "Sq tube 25x25x1.5",
+   "length": 1320,
+   "mass": 1.461,
+   "bbox": [
+    0.0,
+    515.0,
+    1364.0,
+    1320.0,
+    540.0,
+    1389.0
+   ]
+  },
+  {
+   "name": "Gel bed flat bar 1",
+   "group": "frame",
+   "section": "Flat bar 15x5 on edge, let in between the cage longs, top 11.5 below the longs' tops (the longs are the side lip)",
+   "length": 490,
+   "mass": 0.2885,
+   "bbox": [
+    380.0,
+    25.0,
+    1272.5,
+    385.0,
+    515.0,
+    1287.5
+   ]
+  },
+  {
+   "name": "Gel bed flat bar 2",
+   "group": "frame",
+   "section": "Flat bar 15x5 on edge, let in between the cage longs, top 11.5 below the longs' tops (the longs are the side lip)",
+   "length": 490,
+   "mass": 0.2885,
+   "bbox": [
+    685.0,
+    25.0,
+    1272.5,
+    690.0,
+    515.0,
+    1287.5
+   ]
+  },
+  {
+   "name": "Gel bed flat bar 3",
+   "group": "frame",
+   "section": "Flat bar 15x5 on edge, let in between the cage longs, top 11.5 below the longs' tops (the longs are the side lip)",
+   "length": 490,
+   "mass": 0.2885,
+   "bbox": [
+    990.0,
+    25.0,
+    1272.5,
+    995.0,
+    515.0,
+    1287.5
+   ]
+  },
+  {
+   "name": "Gel bed mouth tie",
+   "group": "frame",
+   "section": "Flat bar 30x5, lying on the three divider bar heads, top flush with the bed, welded to both push posts; edges eased",
+   "length": 490,
+   "mass": 0.577,
+   "bbox": [
+    2.0,
+    25.0,
+    1282.5,
+    32.0,
+    515.0,
+    1287.5
+   ]
+  },
+  {
+   "name": "Gel shelf base plate",
+   "group": "alu",
+   "section": "Perforated aluminium sheet 1.5 mm (round holes \u00d85 at 8 staggered, ~35 % open), on the bars, tie and far-plate foot, riveted to the tie and the foot",
+   "length": null,
+   "mass": 2.5496,
+   "bbox": [
+    2.0,
+    26.0,
+    1287.5,
+    1292.0,
+    514.0,
+    1289.0
+   ]
+  },
+  {
+   "name": "Gel deck far plate",
+   "group": "plate",
+   "section": "Plate 1.5 mm folded Z: face from the bed level to the post tops, between the far posts in their plane (488 wide), 30 foot toward the mouth (top at the bed level: the roll ends rest on it), 10 return at the top toward the far end; no holes; fillet both sides to the posts' inner faces",
+   "length": null,
+   "mass": 0.6694,
+   "bbox": [
+    1266.5,
+    26.0,
+    1286.0,
+    1306.5,
+    514.0,
+    1364.0
+   ]
+  },
+  {
+   "name": "Top gel pan",
+   "group": "alu",
+   "section": "Aluminium 5754 sheet 2.0 mm, folded, riveted",
+   "length": null,
+   "mass": 4.695,
+   "bbox": [
+    2.5,
+    6.5,
+    1389.0,
+    1317.5,
+    533.5,
+    1439.0
+   ]
+  },
+  {
+   "name": "Milk crate 1 (fit check)",
+   "group": "crate",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    167.0,
+    28.5,
+    1391.0,
+    493.0,
+    511.5,
+    1671.0
+   ]
+  },
+  {
+   "name": "Milk crate 2 (fit check)",
+   "group": "crate",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    497.0,
+    28.5,
+    1391.0,
+    823.0,
+    511.5,
+    1671.0
+   ]
+  },
+  {
+   "name": "Milk crate 3 (fit check)",
+   "group": "crate",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    827.0,
+    28.5,
+    1391.0,
+    1153.0,
+    511.5,
+    1671.0
+   ]
+  },
+  {
+   "name": "Side rail A1",
+   "group": "frame",
+   "section": "SHS 25x25x1.5, flush inside and out",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    0.0,
+    570.5,
+    1295.0,
+    25.0,
+    595.5
+   ]
+  },
+  {
+   "name": "Side rail B1",
+   "group": "frame",
+   "section": "SHS 25x25x1.5, flush inside and out",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    515.0,
+    570.5,
+    1295.0,
+    540.0,
+    595.5
+   ]
+  },
+  {
+   "name": "End crossbar far 1",
+   "group": "frame",
+   "section": "Flat bar 25x5 on edge",
+   "length": 490,
+   "mass": 0.4808,
+   "bbox": [
+    1315.0,
+    25.0,
+    570.5,
+    1320.0,
+    515.0,
+    595.5
+   ]
+  },
+  {
+   "name": "Side rail A2",
+   "group": "frame",
+   "section": "SHS 25x25x1.5, flush inside and out",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    0.0,
+    837.0,
+    1295.0,
+    25.0,
+    862.0
+   ]
+  },
+  {
+   "name": "Side rail B2",
+   "group": "frame",
+   "section": "SHS 25x25x1.5, flush inside and out",
+   "length": 1270,
+   "mass": 1.4057,
+   "bbox": [
+    25.0,
+    515.0,
+    837.0,
+    1295.0,
+    540.0,
+    862.0
+   ]
+  },
+  {
+   "name": "End crossbar far 2",
+   "group": "frame",
+   "section": "Flat bar 50x5 on edge",
+   "length": 490,
+   "mass": 0.9616,
+   "bbox": [
+    1315.0,
+    25.0,
+    824.5,
+    1320.0,
+    515.0,
+    874.5
+   ]
+  },
+  {
+   "name": "Divider 1 upright push",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1255.5,
+   "mass": 0.8574,
+   "bbox": [
+    2.0,
+    178.0,
+    27.0,
+    18.0,
+    194.0,
+    1282.5
+   ]
+  },
+  {
+   "name": "Divider 1 mid rail 1",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1297,
+   "mass": 0.8858,
+   "bbox": [
+    18.0,
+    178.0,
+    837.0,
+    1315.0,
+    194.0,
+    853.0
+   ]
+  },
+  {
+   "name": "Divider 2 upright push",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1255.5,
+   "mass": 0.8574,
+   "bbox": [
+    2.0,
+    262.0,
+    27.0,
+    18.0,
+    278.0,
+    1282.5
+   ]
+  },
+  {
+   "name": "Divider 2 mid rail 1",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1297,
+   "mass": 0.8858,
+   "bbox": [
+    18.0,
+    262.0,
+    837.0,
+    1315.0,
+    278.0,
+    853.0
+   ]
+  },
+  {
+   "name": "Divider 3 upright push",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1255.5,
+   "mass": 0.8574,
+   "bbox": [
+    2.0,
+    346.0,
+    27.0,
+    18.0,
+    362.0,
+    1282.5
+   ]
+  },
+  {
+   "name": "Divider 3 mid rail 1",
+   "group": "divider",
+   "section": "Sq tube 16x16x1.5",
+   "length": 1297,
+   "mass": 0.8858,
+   "bbox": [
+    18.0,
+    346.0,
+    837.0,
+    1315.0,
+    362.0,
+    853.0
+   ]
+  },
+  {
+   "name": "D-handle A",
+   "group": "handle",
+   "section": "Round tube \u00d825x2, bent R45",
+   "length": 443.4,
+   "mass": 0.503,
+   "bbox": [
+    -76.00000010000004,
+    -1e-07,
+    675.9999999,
+    0.0,
+    25.0000001,
+    1056.0000001
+   ]
+  },
+  {
+   "name": "D-handle B",
+   "group": "handle",
+   "section": "Round tube \u00d825x2, bent R45",
+   "length": 443.4,
+   "mass": 0.503,
+   "bbox": [
+    -76.00000010000004,
+    514.9999999,
+    675.9999999,
+    0.0,
+    540.0000001,
+    1056.0000001
+   ]
+  },
+  {
+   "name": "Mouth bar (swing)",
+   "group": "frame",
+   "section": "Flat bar 25x12 on edge, pivot end full round R12.5 with \u00d810.3, far end R3 corners",
+   "length": 540,
+   "mass": 1.2572,
+   "bbox": [
+    -13.0,
+    0.0,
+    570.5,
+    -1.0,
+    540.0,
+    595.5
+   ]
+  },
+  {
+   "name": "Mouth bar keeper B",
+   "group": "frame",
+   "section": "Laser-cut J, plate 15 S275JR, legs 5, fitted upside down, welded to push post B on three sides",
+   "length": null,
+   "mass": 0.0338,
+   "bbox": [
+    -19.0,
+    520.0,
+    580.5,
+    0.0,
+    535.0,
+    625.0
+   ]
+  },
+  {
+   "name": "Mouth bar catch magnet (keeper B)",
+   "group": "ring",
+   "section": "Pot magnet \u00d813 x 4.5, countersunk for M2.5, ~3 kg, M2.5x8 csk screw up into the tapped ceiling; fitted after powder",
+   "length": null,
+   "mass": 0.0047,
+   "bbox": [
+    -13.5,
+    521.0,
+    595.5,
+    -0.4999999999999996,
+    534.0,
+    600.0
+   ]
+  },
+  {
+   "name": "Mouth bar pivot rivet nut",
+   "group": "ring",
+   "section": "Steel rivet nut M6, reduced head \u00d813 x 1, in a \u00d89 hole in post A's push face; set before coating (thread plugged)",
+   "length": null,
+   "mass": 0.0039,
+   "bbox": [
+    -1.0,
+    6.0,
+    576.5,
+    11.0,
+    19.0,
+    589.5
+   ]
+  },
+  {
+   "name": "Mouth bar pivot sleeve",
+   "group": "ring",
+   "section": "Precision tube \u00d810x1.5, 12.3 long (bar + 0.3)",
+   "length": null,
+   "mass": 0.0039,
+   "bbox": [
+    -13.3,
+    7.5,
+    578.0,
+    -1.0,
+    17.5,
+    588.0
+   ]
+  },
+  {
+   "name": "Mouth bar pivot bolt",
+   "group": "ring",
+   "section": "Button-head bolt M6x25 A2 + washer \u00d818 x 1.6, thread-locker",
+   "length": null,
+   "mass": 0.0105,
+   "bbox": [
+    -18.2,
+    3.5,
+    574.0,
+    10.1,
+    21.5,
+    592.0
+   ]
+  },
+  {
+   "name": "Mouth bar stop (post A)",
+   "group": "frame",
+   "section": "Flat 50x3, on post A's side-A face, z 175-225, its end 13 in front of the push face",
+   "length": 32,
+   "mass": 0.0376,
+   "bbox": [
+    -13.0,
+    -3.0,
+    175.0,
+    19.0,
+    0.0,
+    225.0
+   ]
+  },
+  {
+   "name": "Mouth bar parking magnet (post A)",
+   "group": "ring",
+   "section": "Pot magnet \u00d810 x 4.5 bonded (2-part epoxy) into a \u00d810.2 hole in post A's push face, 0.8 proud; fitted after powder",
+   "length": null,
+   "mass": 0.0028,
+   "bbox": [
+    -0.7999999999999998,
+    7.5,
+    195.0,
+    3.7,
+    17.5,
+    205.0
+   ]
+  },
+  {
+   "name": "Caster bar push end",
+   "group": "base",
+   "section": "Flat bar 175x6 let into the under-frame flush with its underside, 8 x M8 weld nuts on top",
+   "length": 540,
+   "mass": 4.4177,
+   "bbox": [
+    29.5,
+    0.0,
+    0.0,
+    204.5,
+    540.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Caster bar weld nuts push end (8)",
+   "group": "base",
+   "section": "DIN 929 M8 weld nuts on top of the caster bar, flats parallel to the long",
+   "length": null,
+   "mass": 0.0308,
+   "bbox": [
+    40.0,
+    7.5,
+    6.0,
+    194.0,
+    532.5,
+    12.5
+   ]
+  },
+  {
+   "name": "Caster 260mm push end (swivel+brake)",
+   "group": "caster",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    -13.0,
+    -3.0,
+    -294.0,
+    247.0,
+    137.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Caster 260mm push end (swivel+brake)",
+   "group": "caster",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    -13.0,
+    403.0,
+    -294.0,
+    247.0,
+    543.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Caster bar far end",
+   "group": "base",
+   "section": "Flat bar 175x6 let into the under-frame flush with its underside, 8 x M8 weld nuts on top",
+   "length": 540,
+   "mass": 4.4177,
+   "bbox": [
+    1107.5,
+    0.0,
+    0.0,
+    1282.5,
+    540.0,
+    6.0
+   ]
+  },
+  {
+   "name": "Caster bar weld nuts far end (8)",
+   "group": "base",
+   "section": "DIN 929 M8 weld nuts on top of the caster bar, flats parallel to the long",
+   "length": null,
+   "mass": 0.0308,
+   "bbox": [
+    1118.0,
+    7.5,
+    6.0,
+    1272.0,
+    532.5,
+    12.5
+   ]
+  },
+  {
+   "name": "Caster 260mm far end (rigid)",
+   "group": "caster",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    1065.0,
+    -3.0,
+    -294.0,
+    1325.0,
+    137.0,
+    0.0
+   ]
+  },
+  {
+   "name": "Caster 260mm far end (rigid)",
+   "group": "caster",
+   "section": null,
+   "length": null,
+   "mass": 0.0,
+   "bbox": [
+    1065.0,
+    403.0,
+    -294.0,
+    1325.0,
+    543.0,
+    0.0
+   ]
+  }
+ ],
+ "steel_kg": 64.0,
+ "group_kg": {
+  "base": 14.5,
+  "plate": 21.7,
+  "frame": 21.5,
+  "alu": 7.2,
+  "crate": 0.0,
+  "divider": 5.2,
+  "handle": 1.0,
+  "ring": 0.0,
+  "caster": 0.0
+ }
+}

@@ -32,6 +32,7 @@
 | E08 | reseller shows older lower prices | x | x | x | x |
 | E09 | spacer slot+0.5, gauge cold, 0.8 mm per fillet | x | x | x | . |
 | E09 | Spanish, decimal commas, tu/ustedes, no provenance | . | x | x | . |
+| E09 | Edo's slot gauges 68 go / 69.1 no-go, spacers 68.5 | . | x | . | . |
 | E10 | 0.5 g sideways, 0.8 g forward; brakes not restraint | x | x | x | . |
 | E10 | strap high round the top rail and low | x | x | . | . |
 | E10 | lash round the posts above the upper rail | . | x | x | . |
@@ -41,5 +42,6 @@
 | E12 | fatigue at caster-mount weld toes, handle roots, mid-face tabs | x | x | x | . |
 | E12 | repair: grind, drill tip, weld, add load path; 3 repairs = redesign | x | x | . | . |
 | E13 | CTE small car 1.00 x 1.30, net ~1,270 | x | x | x | . |
+| E13 | pre-2025 CTE car 1.00 x 1.25, ~1,220 net | x | x | . | . |
 | E13 | pinned flag along the cart 1,380-1,435 | x | x | x | x |
 | E13 | 1,200 frames + 20 posts just fit (+5); 1,219 fails | x | x | . | . |

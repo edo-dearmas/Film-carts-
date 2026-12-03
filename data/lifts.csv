@@ -2,6 +2,8 @@ name,car_width_mm,car_depth_mm,door_clear_mm,rated_load_kg,source
 EN 81-70 Type 1,1000,1300,800,450,KONE EN 81-70 (load class per knowledge-gaps doc)
 EN 81-70 Type 2,1100,1400,900,630,KONE EN 81-70 (load class per knowledge-gaps doc)
 EN 81-70 Type 3,1100,2100,900,,KONE EN 81-70
-CTE small accessible car (net of 15 mm finishes),970,1270,800,,CTE DB-SUA via COA Malaga NT69 (1.00 x 1.30 from Feb 2025)
+CTE small accessible car from 21 Feb 2025 (net of 15 mm finishes),970,1270,800,,CTE DB-SUA via COA Malaga NT69 (1.00 x 1.30 from 21 Feb 2025)
+CTE small accessible car before 21 Feb 2025 (net of 15 mm finishes),970,1220,800,,CTE DB-SUA Anejo A 2022 via Normatia (1.00 x 1.25; buildings <= 1000 m2); most existing small accessible lifts
 CTE large accessible car (net of 15 mm finishes),1070,1370,800,,CTE DB-SUA (1.10 x 1.40)
 Retrofit 320 kg four-person,840,1050,700,320,Generador de Precios ITA020
+Existing-building smallest wheelchair-usable car (net of 15 mm finishes),870,1170,800,,PRACTICE not code: ~0.90 x 1.20 cited as smallest usable by wheelchair users (Certicalia); door assumed 800

@@ -1,0 +1,502 @@
+[
+ {
+  "en": "4x4 FLAG CART — CRATE BOX, HOLES, BENDS AND VENTS — REV 01 (sheet 9 of 9)",
+  "raw": "4x4 FLAG CART — CRATE BOX, HOLES, BENDS AND VENTS — REV 01  (sheet 9 of 9)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Every drilled hole, fold and vent of the cart on one sheet. Box views in the box's own datums (x from its push-end outer face, y from side A, z from its underside). Hole positions on bars and plates in cart coordinates: x from the push face, y from side A, z from the under-frame underside (= 291 above the ground). Folded dimensions are outside dimensions; the shop adds its own bend allowance.",
+  "raw": "Every drilled hole, fold and vent of the cart on one sheet. Box views in the box's own datums (x from its push-end outer face, y from side A, z from its underside). Hole positions on bars\nand plates in cart coordinates: x from the push face, y from side A, z from the under-frame underside (= 291 above the ground). Folded dimensions are outside dimensions; the shop adds its own bend allowance.",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 CRATE BOX — PLAN of the floor (open long sides along y 0 and y 540)",
+  "raw": "S2 CRATE BOX — PLAN of the floor (open long sides along y 0 and y 540)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "707 outside",
+  "raw": "707 outside",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "540 outside",
+  "raw": "540 outside",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "345.5 to the guide",
+  "raw": "345.5 to the guide",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "8 drains Ø10: corners 30 / 30 from the outside; 4 beside the guide, centres 14 from its faces, y 50 / 490. Guide SHS 16x16x1.5 across the floor, welded to both lips. Lips 20 high along both open sides, top hemmed 8 inward (the doubled edge is the crate's slide).",
+  "raw": "8 drains Ø10: corners 30 / 30 from the outside;\n4 beside the guide, centres 14 from its faces, y 50 / 490.\nGuide SHS 16x16x1.5 across the floor, welded to both lips.\nLips 20 high along both open sides, top hemmed 8\ninward (the doubled edge is the crate's slide).",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 END WALL (both alike), seen from inside the box",
+  "raw": "S2 END WALL (both alike), seen from inside the box",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "tab 480 x 18, corners broken 3x45 (laps the bar's inner face)",
+  "raw": "tab 480 x 18, corners broken 3x45 (laps the bar's inner face)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "192 to the wall top (z 0)",
+  "raw": "192 to the wall top (z 0)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "2 x Ø6.6 (knobs) at y 100 / 440, 9 above the wall top; 2 x Ø4 (chains) at y 120 / 420, 12 below it",
+  "raw": "2 x Ø6.6 (knobs) at y 100 / 440, 9 above the wall top;\n2 x Ø4 (chains) at y 120 / 420, 12 below it",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "2 x Ø8 bungee holes at y 40 / 500, 100 above the floor",
+  "raw": "2 x Ø8 bungee holes at y 40 / 500, 100 above the floor",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "LIP SECTION (side A)",
+  "raw": "LIP SECTION (side A)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "hem 8",
+  "raw": "hem 8",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "floor 1.5",
+  "raw": "floor 1.5",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "inside R = t on every fold; hem closed flat (180°)",
+  "raw": "inside R = t on every fold;\nhem closed flat (180°)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "HOLE SCHEDULE (cart coordinates unless stated)",
+  "raw": "HOLE SCHEDULE (cart coordinates unless stated)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B4 caster bars (2)",
+  "raw": "B4 caster bars (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø12.6 for M10 weld-nut pilots",
+  "raw": "Ø12.6 for M10 weld-nut pilots",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "x 64.5 / 169.5 / 1154.5 / 1259.5; y 12 / 92 / 448 / 528 (pattern 105 x 80 per caster)",
+  "raw": "x 64.5 / 169.5 / 1154.5 / 1259.5; y 12 / 92 / 448 / 528 (pattern 105 x 80 per caster)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B3 cross bars 1 and 3",
+  "raw": "B3 cross bars 1 and 3",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø8.1 for M6 weld-nut pilots",
+  "raw": "Ø8.1 for M6 weld-nut pilots",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "y 100 / 440, z 9 (9 above the bar's bottom edge); nut on the outer face",
+  "raw": "y 100 / 440, z 9 (9 above the bar's bottom edge); nut on the outer face",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B3 cross bar 2",
+  "raw": "B3 cross bar 2",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø8.1 for M6 weld-nut pilot",
+  "raw": "Ø8.1 for M6 weld-nut pilot",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "y 270, z 9; nut on the far face",
+  "raw": "y 270, z 9; nut on the far face",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B6 strap",
+  "raw": "B6 strap",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø6.6 slotted 3 vertical; Ø4",
+  "raw": "Ø6.6 slotted 3 vertical; Ø4",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "centred: Ø6.6 at z 9 (knob), Ø4 at z -15 (chain anchor, below bar 2)",
+  "raw": "centred: Ø6.6 at z 9 (knob), Ø4 at z -15 (chain anchor, below bar 2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 crate box tabs",
+  "raw": "S2 crate box tabs",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "y 100 / 440, 9 above the wall top (knob screws)",
+  "raw": "y 100 / 440, 9 above the wall top (knob screws)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 crate box end walls",
+  "raw": "S2 crate box end walls",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "y 120 / 420, 12 below the wall top (chain anchors)",
+  "raw": "y 120 / 420, 12 below the wall top (chain anchors)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø8 (bungee)",
+  "raw": "Ø8 (bungee)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "y 40 / 500, 100 above the floor",
+  "raw": "y 40 / 500, 100 above the floor",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 crate box floor",
+  "raw": "S2 crate box floor",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø10 drains",
+  "raw": "Ø10 drains",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "see the plan: 30 / 30 corners; beside the guide at y 50 / 490",
+  "raw": "see the plan: 30 / 30 corners; beside the guide at y 50 / 490",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S1 base tray floor",
+  "raw": "S1 base tray floor",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø8 drains",
+  "raw": "Ø8 drains",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "x 35 and 1286; y 114.5 / 241 / 299 / 425.5 (centre of every bay and slot)",
+  "raw": "x 35 and 1286; y 114.5 / 241 / 299 / 425.5 (centre of every bay and slot)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B1 under-frame longs",
+  "raw": "B1 under-frame longs",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "notch 140 long",
+  "raw": "notch 140 long",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "x 47-187 and 1137-1277: bottom wall removed, both side walls cut 6 deep (the caster bar sits in it, flush underneath)",
+  "raw": "x 47-187 and 1137-1277: bottom wall removed, both side walls cut 6 deep (the caster bar sits in it, flush underneath)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "A1 pan only",
+  "raw": "A1 pan only",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "open to Ø6 after drilling",
+  "raw": "open to Ø6 after drilling",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "the outer two rivet holes at each end, both sides: x 60 / 210 / 1110 / 1260 (slip for expansion)",
+  "raw": "the outer two rivet holes at each end, both sides: x 60 / 210 / 1110 / 1260 (slip for expansion)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "A1 pan + F3 top longs",
+  "raw": "A1 pan + F3 top longs",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø5 rivet, drilled on assembly",
+  "raw": "Ø5 rivet, drilled on assembly",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "x 60-1260 at 150 (9 per side); y 17 / 523 (clear of the lip bend; long-series drill)",
+  "raw": "x 60-1260 at 150 (9 per side); y 17 / 523 (clear of the lip bend; long-series drill)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "A2 shelf base + G2 mouth tie",
+  "raw": "A2 shelf base + G2 mouth tie",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø4.9 in the tie (R2)",
+  "raw": "Ø4.9 in the tie (R2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "through a perforation of A2: x 17; y ≈ 100 / 241 / 299 / 440 (between the divider bar heads); on assembly, after coating, before A1",
+  "raw": "through a perforation of A2: x 17; y ≈ 100 / 241 / 299 / 440 (between the divider bar heads); on assembly, after coating, before A1",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "A2 shelf base + S3 far-plate foot",
+  "raw": "A2 shelf base + S3 far-plate foot",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Ø4.9 in the foot (R2)",
+  "raw": "Ø4.9 in the foot (R2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "through a perforation of A2 (opened to Ø6.5, slip): x 1279; y ≈ 100 / 270 / 440; on assembly, after coating, before A1",
+  "raw": "through a perforation of A2 (opened to Ø6.5, slip): x 1279; y ≈ 100 / 270 / 440; on assembly, after coating, before A1",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Hole",
+  "raw": "Hole",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Qty",
+  "raw": "Qty",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Position",
+  "raw": "Position",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "BEND LIST",
+  "raw": "BEND LIST",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S1 base tray, DC01 2.0",
+  "raw": "S1 base tray, DC01 2.0",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "2 side walls 50 up 90°; far wall 50 up; push stopper 25 up",
+  "raw": "2 side walls 50 up 90°; far wall 50 up; push stopper 25 up",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "corners notched 27 x 27 round the posts; corners not welded",
+  "raw": "corners notched 27 x 27 round the posts; corners not welded",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S2 crate box, DC01 1.5",
+  "raw": "S2 crate box, DC01 1.5",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "2 end walls 192 up 90° (with tabs 18); 2 lips 20 up 90°; 2 hems 8, 180° in",
+  "raw": "2 end walls 192 up 90° (with tabs 18); 2 lips 20 up 90°; 2 hems 8, 180° in",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "corners relief-notched, not welded (they drain)",
+  "raw": "corners relief-notched, not welded (they drain)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "S3 gel far plate, DC01 1.5, 488 wide",
+  "raw": "S3 gel far plate, DC01 1.5, 488 wide",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Z: foot 30 at 90° toward the mouth (bottom); return 10 at 90° toward the far end (top)",
+  "raw": "Z: foot 30 at 90° toward the mouth (bottom); return 10 at 90° toward the far end (top)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "no holes; cut to fit between the far posts",
+  "raw": "no holes; cut to fit between the far posts",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "A1 top pan, 5754 H22 2.0",
+  "raw": "A1 top pan, 5754 H22 2.0",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "4 lips 50 up 90°",
+  "raw": "4 lips 50 up 90°",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "corners relief-notched and TIG-welded inside",
+  "raw": "corners relief-notched and TIG-welded inside",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "H1 loop handles, Ø25x2",
+  "raw": "H1 loop handles, Ø25x2",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "two 90° bends, R45 on the centre line, 355 between leg centre lines, 380 x 76 outer",
+  "raw": "two 90° bends, R45 on the centre line, 355 between leg centre lines, 380 x 76 outer",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "R40-50 ok; bend from 600 and trim; mandrel or compression former",
+  "raw": "R40-50 ok; bend from 600 and trim; mandrel or compression former",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Folds",
+  "raw": "Folds",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Inside R",
+  "raw": "Inside R",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Note",
+  "raw": "Note",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "VENT SCHEDULE: one Ø5 per closed tube before coating (two for immersion)",
+  "raw": "VENT SCHEDULE: one Ø5 per closed tube before coating (two for immersion)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B1 under-frame longs (2)",
+  "raw": "B1 under-frame longs (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "underside, x 1300 (beyond the far caster notch)",
+  "raw": "underside, x 1300 (beyond the far caster notch)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B2 under-frame ends (2)",
+  "raw": "B2 under-frame ends (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "underside, centre",
+  "raw": "underside, centre",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "F1 posts (4)",
+  "raw": "F1 posts (4)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "inner face, 50 below the top long",
+  "raw": "inner face, 50 below the top long",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "F2 cage longs (2)",
+  "raw": "F2 cage longs (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "underside, 60 from the far end",
+  "raw": "underside, 60 from the far end",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "F3 top longs (2)",
+  "raw": "F3 top longs (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "F4 side rails (4)",
+  "raw": "F4 side rails (4)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "D1 mouth bars (3)",
+  "raw": "D1 mouth bars (3)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "side-A face, 50 above the floor",
+  "raw": "side-A face, 50 above the floor",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "D2 mid bars (3)",
+  "raw": "D2 mid bars (3)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "side-A face, 50 from the mouth",
+  "raw": "side-A face, 50 from the mouth",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "B5 crate-box guide",
+  "raw": "B5 crate-box guide",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "far-side face, 30 from side A",
+  "raw": "far-side face, 30 from side A",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "H1 loop handles (2)",
+  "raw": "H1 loop handles (2)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "underside of the lower leg (drains)",
+  "raw": "underside of the lower leg (drains)",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Member",
+  "raw": "Member",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "Where",
+  "raw": "Where",
+  "sheet": "details_sheet.py"
+ },
+ {
+  "en": "NOTES 1. S2 is removable without tools: after coating, 4 star-knob screws M6 (N5, Ø25) with conical spring washers (N6) from inside the box into the weld nuts on bars 1 and 3, 1 through the strap B6 into bar 2; each knob on an 80 mm ball chain (L1) from a Ø3 hole in one lobe to the Ø4 anchor below it. Trial-fit before coating. Deburr raw edges R1. 2. Weld the guide B5 to both hemmed lips (a=1.5 each end + one 15 stitch each side) and the strap B6 to the guide before coating. 3. Weld nuts DIN 929: pilot into the hole, projections on the bar face; weld before the bar is fitted. B4 outer rows end up inside the longs (17 AF in a 22 cavity): flats parallel to the long's walls (2.0 / 3.0 clear); tack only at the two corners pointing ±x, or projection-weld; trial-fit the bar in a tube offcut first. 4. Rivet holes are drilled through the pan into the tube on assembly, after coating; zinc-rich primer in each tube hole, MS-polymer bead inboard of the rivet line (not on it), then rivet with an extended or slim nose. Shelf base A2 goes on BEFORE the pan A1: large-flange rivets R2 through the nearest perforation (the plate is not drilled; the 3 at the foot opened to Ø6.5), on a thin MS-polymer bead along each bed bar.",
+  "raw": "NOTES\n1. S2 is removable without tools: after coating, 4 star-knob screws M6 (N5, Ø25) with conical spring washers (N6) from inside the box into the weld nuts on bars 1 and 3,\n    1 through the strap B6 into bar 2; each knob on an 80 mm ball chain (L1) from a Ø3 hole in one lobe to the Ø4 anchor below it. Trial-fit before coating. Deburr raw edges R1.\n2. Weld the guide B5 to both hemmed lips (a=1.5 each end + one 15 stitch each side) and the strap B6 to the guide before coating.\n3. Weld nuts DIN 929: pilot into the hole, projections on the bar face; weld before the bar is fitted. B4 outer rows end up inside the longs (17 AF in a 22 cavity):\n    flats parallel to the long's walls (2.0 / 3.0 clear); tack only at the two corners pointing ±x, or projection-weld; trial-fit the bar in a tube offcut first.\n4. Rivet holes are drilled through the pan into the tube on assembly, after coating; zinc-rich primer in each tube hole, MS-polymer bead inboard of the rivet line\n    (not on it), then rivet with an extended or slim nose. Shelf base A2 goes on BEFORE the pan A1:\n    large-flange rivets R2 through the nearest perforation (the plate is not drilled; the 3 at the foot opened to Ø6.5), on a thin MS-polymer bead along each bed bar.",
+  "sheet": "details_sheet.py"
+ }
+]
