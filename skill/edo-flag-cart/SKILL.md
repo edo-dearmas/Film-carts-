@@ -132,7 +132,7 @@ Use with `film-cart-design`. These rules override it. The full design record is 
   - CB4-015 DXF flats (K 0.44, inside R = t).
 
 ## Model and files
-- **Status (16 Nov 2026):** the Issue 01 CadQuery model (`cart_model.py`) and its drawing pipeline (bom, part sheets, flats, Spanish layer, STEP export, `regen01.sh`) live only in the workspace of the original session (the chat that built Issue 01), which is temporary. On 16 Nov that session sent Edo a zip of the sources (`carro_4x4_fuentes_issue01_2026-11-16.zip`); if it is on his Mac, put it in the `film-carts` repository under `issue01/`. They are not on GitHub or in a connected folder.
+- **Status (3 Dec 2026):** the Issue 01 CadQuery model (`cart_model.py`) and its drawing pipeline (bom, part sheets, flats, Spanish layer, STEP export, `regen01.sh`) are in Edo's private GitHub repository `edo-dearmas/Film-carts-` under `issue01/` (added 3 Dec 2026 from `carro_4x4_fuentes_issue01_2026-11-16.zip`, which is also in the project files). The internal cost workbook is not in the repository. The pipeline paths still point at the old workspace (`/home/claude/cart/`).
 - **Rebuilding:** the numbers above and the design record (`claude/cart-design-review-revP.md`, `claude/production-package-rev01.md`) are enough to rebuild the model. Rebuild it inside the `film-carts` repository as a configuration of the `cartlab` engine, then the drawing pipeline on top. Model conventions to keep: z 0 at the under-frame underside, ground 294 below; x 0 at the push face (the mouth); y 0 at side A.
 - **Pipeline rules to keep when rebuilding:**
   - One source (the BOM) for the cut list, sheet parts, bought parts, weights and document register.

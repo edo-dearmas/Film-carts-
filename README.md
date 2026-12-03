@@ -13,7 +13,7 @@ Edo de Armas's design engine for film, TV and photo carts: US function at Europe
 | `evals/coverage.py` | Static audit: is every fact the briefs need in the lean skills, or in the project doc they point to? `tests/test_skill_coverage.py` fails if a trim drops one |
 | `skill/` | The current skills: `film-cart-design` (lean core) and `edo-flag-cart` (Edo's own cart) |
 | `skill-archive/` | The previous full-length skill (14 Nov 2026) and the two docs it leaned on |
-| `issue01/` | Sources of Edo's Issue 01 Rev. 01 cart (16 Nov 2026): the CadQuery model `cart_model.py`, the drawing pipeline in `production_rev01/` and the design record. The internal cost workbook is not in the repository |
+| `issue01/` | Sources of Edo's Issue 01 Rev. 01 cart (16 Nov 2026): the CadQuery model `cart_model.py`, the drawing pipeline in `production_rev01/`, the design record, the model viewer and dated reference copies. The internal cost workbook is not in the repository |
 
 The knowledge itself (makers, history, patterns, photos, field rules) lives in the FILM CARTS project docs on claude.ai; the skills point there.
 
