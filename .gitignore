@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Internal cost workbook: never in the repository
+*coste_interno*

@@ -1,0 +1,589 @@
+<title>4x4 Flag Cart Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a drawing sheet turned into a bench tool. Title block across the top, the model in a framed
+   viewport, a control rail at the right that stacks under the viewport on a phone. */
+:root {
+  --paper: #e6e9ec; --panel: #f4f5f7; --ink: #14181c; --muted: #55606a; --line: #c2c9cf;
+  --accent: #d96a0b; --accent-ink: #1a1206; --blue: #235fae;
+  --stage-a: #f5f7f8; --stage-b: #d3d9de;
+  --steel: #1b1d20; --edge: #7a838d; --grid: #aeb7bf; --flag: #9a9485; --shadow: 0.2;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111316; --panel: #1a1e22; --ink: #e8ecef; --muted: #98a2ab; --line: #2f363d;
+    --accent: #f08a2e; --accent-ink: #1a1206; --blue: #6aa5f2;
+    --stage-a: #2a3037; --stage-b: #15181c;
+    --steel: #3a4047; --edge: #96a1ac; --grid: #3d454d; --flag: #8f8a7c; --shadow: 0.38;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #111316; --panel: #1a1e22; --ink: #e8ecef; --muted: #98a2ab; --line: #2f363d;
+  --accent: #f08a2e; --accent-ink: #1a1206; --blue: #6aa5f2;
+  --stage-a: #2a3037; --stage-b: #15181c;
+  --steel: #3a4047; --edge: #96a1ac; --grid: #3d454d; --flag: #8f8a7c; --shadow: 0.38;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 14px; line-height: 1.4; }
+* { box-sizing: border-box; }
+.app {
+  height: 100%; display: grid; gap: 10px;
+  grid-template-columns: minmax(0, 1fr) 328px; grid-template-rows: auto minmax(0, 1fr);
+  padding-block: 10px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* title block */
+.tb { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: stretch; border: 1.5px solid var(--ink); background: var(--panel); }
+.tb-name { padding: 8px 16px 9px; display: flex; flex-direction: column; justify-content: center; flex: 1 1 240px; min-width: 0; }
+.tb h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 30px; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; }
+.tb-sub { margin-top: 3px; color: var(--muted); font-size: 12.5px; }
+.tb-facts { display: flex; flex-wrap: wrap; margin: 0; }
+.tb-facts div { padding: 7px 16px 8px; border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.tb-facts dt { font-family: var(--display); font-weight: 600; font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.tb-facts dd { margin: 0; font-family: var(--mono); font-size: 13.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* viewport */
+.stage { position: relative; min-height: 0; min-width: 0; border: 1px solid var(--line); background: linear-gradient(var(--stage-a), var(--stage-b)); overflow: hidden; }
+#gl { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+.views { position: absolute; top: 10px; right: 10px; display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.card { position: absolute; left: 10px; bottom: 10px; width: min(360px, calc(100% - 20px)); background: var(--panel); border: 1px solid var(--line); padding: 10px 12px 11px; }
+.card h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 19px; line-height: 1.15; letter-spacing: 0.01em; text-wrap: balance; }
+.card-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ref { font-family: var(--mono); font-size: 12px; font-weight: 500; background: var(--accent); color: var(--accent-ink); padding: 1px 6px; }
+.sheet { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.card p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+.card p.say { color: var(--ink); }
+.card dl { margin: 8px 0 0; display: flex; gap: 18px; flex-wrap: wrap; }
+.card dl div { display: flex; flex-direction: column; }
+.card dt { font-family: var(--display); font-weight: 600; font-size: 11.5px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.card dd { margin: 0; font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
+.card .x { position: absolute; top: 6px; right: 6px; width: 26px; height: 26px; padding: 0; border: 0; background: none; color: var(--muted); font-size: 17px; line-height: 1; cursor: pointer; }
+.hint { margin: 0; color: var(--muted); font-size: 13px; }
+.dim { position: absolute; transform: translate(-50%, -50%); font-family: var(--mono); font-size: 12px; font-weight: 500; background: var(--blue); color: #fff; padding: 1px 6px; pointer-events: none; white-space: nowrap; }
+[hidden] { display: none !important; }   /* the page's own rule: .fail and others set display */
+.fail { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; color: var(--muted); }
+
+/* control rail */
+.rail { min-height: 0; overflow-y: auto; border: 1px solid var(--line); background: var(--panel); padding: 4px 14px 14px; }
+.rail section { padding: 12px 0 13px; border-bottom: 1px solid var(--line); }
+.rail section:last-child { border-bottom: 0; padding-bottom: 0; }
+.rail h3 { margin: 0 0 8px; font-family: var(--display); font-weight: 600; font-size: 13px; letter-spacing: 0.11em; text-transform: uppercase; color: var(--muted); }
+.opts { display: grid; gap: 5px; }
+.opt { position: relative; display: block; cursor: pointer; }
+.opt input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.opt span { display: block; border: 1px solid var(--line); padding: 7px 10px 8px; background: transparent; }
+.opt b { display: block; font-weight: 600; font-size: 14px; }
+.opt i { display: block; font-style: normal; font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+.opt input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--panel); }
+.opt input:checked + span i { color: var(--panel); opacity: 0.78; }
+.opt input:focus-visible + span, .seg input:focus-visible + span, .chk input:focus-visible + span { outline: 2px solid var(--blue); outline-offset: 2px; }
+.note { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+.seg { display: flex; }
+.seg label { position: relative; flex: 1 1 0; min-width: 0; cursor: pointer; }
+.seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.seg span { display: block; text-align: center; padding: 6px 4px; border: 1px solid var(--line); margin-left: -1px; font-weight: 500; font-size: 13.5px; white-space: nowrap; }
+.seg label:first-child span { margin-left: 0; }
+.seg input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--panel); position: relative; }
+.row { display: flex; align-items: center; gap: 10px; margin-top: 9px; }
+.row output { font-family: var(--mono); font-size: 12.5px; color: var(--muted); min-width: 62px; text-align: right; font-variant-numeric: tabular-nums; }
+input[type="range"] { flex: 1 1 auto; min-width: 0; accent-color: var(--accent); height: 22px; margin: 0; }
+input[type="range"]:disabled { opacity: 0.4; }
+.chks { display: flex; flex-wrap: wrap; gap: 5px; }
+.chk { position: relative; cursor: pointer; }
+.chk input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chk span { display: block; border: 1px solid var(--line); padding: 4px 9px 5px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.chk input:checked + span { color: var(--ink); border-color: var(--ink); }
+.chk input:checked + span::before { content: "■ "; color: var(--accent); font-size: 10px; vertical-align: 1px; }
+.chk input:not(:checked) + span::before { content: "□ "; font-size: 10px; vertical-align: 1px; }
+button.b { font: inherit; font-size: 13px; font-weight: 500; color: var(--ink); background: var(--panel); border: 1px solid var(--line); padding: 4px 9px 5px; cursor: pointer; }
+button.b:hover { border-color: var(--ink); }
+button.b:focus-visible, .card .x:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.jumps { display: flex; flex-wrap: wrap; gap: 5px; }
+
+@media (max-width: 860px) {
+  html, body { height: auto; }
+  .app { height: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; }
+  .stage { display: flex; flex-direction: column; }
+  #gl { height: min(56svh, 480px); min-height: 300px; flex: none; }
+  .card { position: static; width: auto; border-width: 1px 0 0; }
+  .rail { overflow: visible; }
+  .tb h1 { font-size: 26px; }
+  .tb-facts { width: 100%; border-top: 1px solid var(--line); }
+  .tb-facts div { flex: 1 1 46%; border-left: 0; padding: 6px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="app">
+  <header class="tb">
+    <div class="tb-name">
+      <h1>4x4 Flag Cart</h1>
+      <div class="tb-sub">Explorer. Issue 01 model, for internal use.</div>
+    </div>
+    <dl class="tb-facts">
+      <div><dt>Overall</dt><dd id="f-env">1401 × 546 × 1733 mm</dd></div>
+      <div><dt>Steel</dt><dd id="f-steel">62.9 kg</dd></div>
+      <div><dt>Rolling, empty</dt><dd id="f-roll">86.4 kg</dd></div>
+      <div><dt>Bay load, est.</dt><dd id="f-load">127 kg</dd></div>
+    </dl>
+  </header>
+
+  <main class="stage" id="stage">
+    <canvas id="gl" aria-label="3D model of the flag cart. Drag to orbit, scroll to zoom, click a part for its details."></canvas>
+    <div class="views" role="group" aria-label="Camera views">
+      <button class="b" data-view="iso">Iso</button>
+      <button class="b" data-view="mouth">Mouth</button>
+      <button class="b" data-view="side">Side</button>
+      <button class="b" data-view="top">Top</button>
+      <button class="b" data-view="under">Under</button>
+    </div>
+    <div class="dim" id="dim-l" hidden></div>
+    <div class="dim" id="dim-w" hidden></div>
+    <div class="dim" id="dim-h" hidden></div>
+    <div class="card" id="card" aria-live="polite">
+      <p class="hint" id="hint">Drag to orbit, scroll or pinch to zoom. Click or tap a part for its reference, section and weight.</p>
+      <div id="sel" hidden>
+        <button class="x" id="sel-x" aria-label="Clear selection">×</button>
+        <div class="card-top"><span class="ref" id="sel-ref"></span><span class="sheet" id="sel-sheet"></span></div>
+        <h2 id="sel-title"></h2>
+        <p class="say" id="sel-say"></p>
+        <p id="sel-desc"></p>
+        <dl id="sel-dl"></dl>
+      </div>
+    </div>
+    <div class="fail" id="fail" hidden>This browser could not start 3D graphics, so the model cannot be shown here.</div>
+  </main>
+
+  <aside class="rail" aria-label="Controls">
+    <section>
+      <h3>Load</h3>
+      <div class="opts" role="radiogroup" aria-label="Load">
+        <label class="opt"><input type="radio" name="load" id="load-empty" value="empty"><span><b>Empty</b></span></label>
+        <label class="opt"><input type="radio" name="load" id="load-full" value="full" checked><span><b id="lf-t">22 flags + 2 mirrors</b><i id="lf-i">The design load: 11 flags a bay, a mirror board in each slot.</i></span></label>
+        <label class="opt"><input type="radio" name="load" id="load-c100" value="c100"><span><b id="lc-t">22 flags + 2 C-100s</b><i>A C-100 frame in each slot: 60 thick with pads and yoke, measured. Yoke not drawn.</i></span></label>
+      </div>
+      <p class="note" id="load-note"></p>
+    </section>
+    <section>
+      <h3>Retaining bar</h3>
+      <div class="seg" role="radiogroup" aria-label="Retaining bar">
+        <label><input type="radio" name="bar" id="bar-up" value="up" checked><span>Up, closed</span></label>
+        <label><input type="radio" name="bar" id="bar-down" value="down"><span>Down, open</span></label>
+      </div>
+    </section>
+    <section>
+      <h3>Jump to</h3>
+      <div class="jumps" id="jumps"></div>
+    </section>
+    <section>
+      <h3>Explode</h3>
+      <div class="row" style="margin-top:0"><input type="range" id="explode" min="0" max="100" value="0" aria-label="Explode"><output id="explode-out">0 %</output></div>
+    </section>
+    <section>
+      <h3>Cut</h3>
+      <div class="seg" role="radiogroup" aria-label="Cut direction">
+        <label><input type="radio" name="cut" id="cut-off" value="off" checked><span>Off</span></label>
+        <label><input type="radio" name="cut" id="cut-side" value="side"><span>Side</span></label>
+        <label><input type="radio" name="cut" id="cut-mouth" value="mouth"><span>Mouth</span></label>
+        <label><input type="radio" name="cut" id="cut-top" value="top"><span>Top</span></label>
+      </div>
+      <div class="row"><input type="range" id="cut" min="0" max="1000" value="500" aria-label="Cut position" disabled><output id="cut-out">off</output></div>
+    </section>
+    <section>
+      <h3>Show</h3>
+      <div class="chks">
+        <label class="chk"><input type="checkbox" id="show-frame" checked><span>Frame</span></label>
+        <label class="chk"><input type="checkbox" id="show-pan" checked><span>Pan and shelf</span></label>
+        <label class="chk"><input type="checkbox" id="show-casters" checked><span>Casters</span></label>
+        <label class="chk"><input type="checkbox" id="show-crates" checked><span>Crates</span></label>
+        <label class="chk"><input type="checkbox" id="show-gel" checked><span>Gel rolls</span></label>
+        <label class="chk"><input type="checkbox" id="show-size"><span>Overall size</span></label>
+      </div>
+    </section>
+  </aside>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/controls/OrbitControls.js"></script>
+<script id="cart-meta" type="application/json">/*META*/</script>
+<script id="cart-bin" type="text/plain">/*BIN*/</script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (s) { return document.querySelector(s); };
+  var meta = JSON.parse($('#cart-meta').textContent);
+  var F = meta.facts;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ---------- facts and copy
+  var LOADS = {
+    empty: { kg: 0, note: '' },
+    full: { kg: F.nflags * 3 + 2 * 21.4, note: 'A mirror board has ' + (F.slot - 2 * F.lining - 32) + ' mm of play in a ' + F.slot + ' mm slot. Weights are estimates: 3 kg a dressed flag, 21.4 kg a glass mirror board.' },
+    c100: { kg: F.nflags * 3 + 2 * 15, note: 'Frame drawn at ' + F.bag[0] + ' × ' + F.bag[2] + ' × ' + F.bag[1] + ' mm: 60 is the frame\u2019s thickest point, pads and yoke included, measured on your frame. The slots are ' + F.slot + ' mm: ' + (F.slot - 2 * F.lining) + ' between the felt strips, so a ' + F.bag[1] + ' mm frame has ' + (F.slot - 2 * F.lining - F.bag[1]) + ' mm of play. The yoke is not drawn. Weights are estimates: 3 kg a flag, 15 kg a C-100.' }
+  };
+  var env = F.env;
+  $('#lf-t').textContent = F.nflags + ' flags + 2 mirrors'; $('#lc-t').textContent = F.nflags + ' flags + 2 C-100s';
+  $('#lf-i').textContent = 'The design load: ' + F.per_bay + ' flags a bay, a mirror board in each slot.';
+  if (F.steel_kg) { $('#f-steel').textContent = F.steel_kg.toFixed(1) + ' kg'; $('#f-roll').textContent = F.rolling_kg.toFixed(1) + ' kg'; }
+  $('#f-env').textContent = Math.round(env[3] - env[0]) + ' × ' + Math.round(env[4] - env[1]) + ' × ' + Math.round(env[5] - env[2]) + ' mm';
+
+  if (!window.THREE) { $('#fail').hidden = false; $('#card').hidden = true; return; }
+  var THREE = window.THREE;
+
+  // ---------- binary geometry
+  var raw = atob($('#cart-bin').textContent.trim());
+  var bytes = new Uint8Array(raw.length);
+  for (var i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  var buf = bytes.buffer;
+
+  // ---------- renderer and scene
+  var stage = $('#stage'), canvas = $('#gl'), renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
+  } catch (e) { $('#fail').hidden = false; $('#card').hidden = true; return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.localClippingEnabled = true;
+
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(30, 1, 40, 40000);
+  var controls = new THREE.OrbitControls(camera, canvas);
+  controls.enableDamping = true; controls.dampingFactor = 0.09;
+  controls.minDistance = 350; controls.maxDistance = 9000;
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x6c7279, 0.5));
+  var key = new THREE.DirectionalLight(0xffffff, 0.62);
+  key.position.set(-1700, 3400, 2300); key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048);
+  var sc = key.shadow.camera; sc.left = -2300; sc.right = 2300; sc.top = 2300; sc.bottom = -2300; sc.near = 200; sc.far = 9000;
+  key.shadow.bias = -0.0006; key.shadow.normalBias = 2;
+  key.target.position.set(620, 600, -270); scene.add(key); scene.add(key.target);
+  var fill = new THREE.DirectionalLight(0xffffff, 0.2); fill.position.set(2600, 1400, -2600); scene.add(fill);
+  var rim = new THREE.DirectionalLight(0xffffff, 0.16); rim.position.set(600, 800, -3200); scene.add(rim);
+
+  var C = { x: (env[0] + env[3]) / 2, y: (env[5] - env[2]) / 2, z: -(env[1] + env[4]) / 2 };   // cart centre, world
+  var groundMat = new THREE.ShadowMaterial({ opacity: 0.2 });
+  var ground = new THREE.Mesh(new THREE.PlaneGeometry(14000, 14000), groundMat);
+  ground.rotation.x = -Math.PI / 2; ground.position.set(C.x, 0, C.z); ground.receiveShadow = true; scene.add(ground);
+  var grid = new THREE.GridHelper(6000, 12, 0x888888, 0x888888);                                // 500 mm squares
+  grid.position.set(C.x, 0.6, C.z); grid.material.transparent = true; grid.material.opacity = 0.55; scene.add(grid);
+
+  // CAD is z-up (x along the cart from the push face, y across from side A); the root turns it y-up and stands it on the floor
+  var root = new THREE.Group(); root.rotation.x = -Math.PI / 2; root.position.y = -F.ground; scene.add(root);
+
+  var GEL = [0xe8953a, 0x4f86d6, 0xe9e7df, 0x7b7f86, 0xf0b56a, 0x86aee6];                      // CTO, CTB, white diffusion, ND, half CTO, half CTB
+  function look(p, n) {
+    switch (p.c) {
+      case 'alu': return { color: 0xb7bcc4, roughness: 0.42, metalness: 0.35 };
+      case 'hw': return { color: 0xc9cdd3, roughness: 0.4, metalness: 0.4 };
+      case 'caster': return { color: 0x565b62, roughness: 0.8, metalness: 0.05 };
+      case 'crate': return { color: 0x6f9fd0, roughness: 0.7, metalness: 0, transparent: true, opacity: 0.5, depthWrite: false };
+      case 'mirror': return { color: 0x9fc6e2, roughness: 0.22, metalness: 0.35 };
+      case 'gel': return { color: GEL[n % GEL.length], roughness: 0.5, metalness: 0 };
+      case 'c100': return { color: 0x6e5aa6, roughness: 0.85, metalness: 0 };
+      default: return { color: 0x25282c, roughness: 0.6, metalness: 0.22 };
+    }
+  }
+  // how far each part travels at full explode, in CAD mm
+  function travel(p) {
+    var n = p.n;
+    if (p.c === 'flag') return [-760, 0, 0];
+    if (p.c === 'mirror') return [-560, 0, 0];
+    if (p.c === 'c100') return [-660, 0, 0];
+    if (p.c === 'gel') return [0, 0, 300];
+    if (p.c === 'caster') return [0, 0, -330];
+    if (n.indexOf('Milk crate') === 0) return [0, 0, 640];
+    if (n.indexOf('Half crate 1') === 0) return [0, -560, -250];
+    if (n.indexOf('Half crate 2') === 0) return [0, 560, -250];
+    if (n === 'Top gel pan') return [0, 0, 450];
+    if (n === 'Gel shelf base plate') return [0, 0, 170];
+    if (n === 'Gel deck far plate') return [220, 0, 0];
+    if (n.indexOf('Under-floor box') === 0) return [0, 0, -250];
+    if (n.indexOf('Caster bar') === 0) return [0, 0, -130];
+    if (n.indexOf('D-handle') === 0) return [-170, 0, 0];
+    if (n === 'Mouth bar (swing)') return [-300, 0, 0];
+    if (n === 'Mouth bar pivot bolt') return [-390, 0, 0];
+    if (n === 'Mouth bar pivot sleeve') return [-215, 0, 0];
+    if (n === 'Mouth bar pivot rivet nut') return [-95, 0, 0];
+    if (n === 'Mouth bar keeper B') return [-110, 0, 0];
+    if (n.indexOf('Mouth bar catch magnet') === 0) return [-110, 0, -70];
+    if (n.indexOf('Mouth bar parking magnet') === 0) return [-110, 0, 0];
+    if (n.indexOf('Mouth bar stop') === 0) return [0, -90, 0];
+    return [0, 0, 0];
+  }
+
+  var edgeMat = new THREE.LineBasicMaterial({ color: 0x6d7680, transparent: true, opacity: 0.75 });
+  var edgeSel = new THREE.LineBasicMaterial({ color: 0xd96a0b });
+  var items = [], pickable = [], barPivot = null, gelN = 0;
+  meta.parts.forEach(function (p) {
+    var geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(buf, p.vo, p.vn * 3), 3));
+    geo.setIndex(new THREE.BufferAttribute(new Uint16Array(buf, p.io, p.tn * 3), 1));
+    geo.computeVertexNormals();
+    function mk(st) { st.side = THREE.DoubleSide; st.clipShadows = true; return new THREE.MeshStandardMaterial(st); }
+    var mats;
+    if (p.sp != null) {                                    // a flag: rod frame and pin, then the cloth
+      geo.addGroup(0, p.sp * 3, 0); geo.addGroup(p.sp * 3, (p.tn - p.sp) * 3, 1);
+      mats = [mk({ color: 0xc3c7cd, roughness: 0.38, metalness: 0.3 }),
+              mk(p.fab === 'silk' ? { color: 0xeceae3, roughness: 0.9, metalness: 0 } : { color: 0x1b1b1e, roughness: 1, metalness: 0 })];
+    } else mats = [mk(look(p, p.c === 'gel' ? gelN++ : 0))];
+    var mesh = new THREE.Mesh(geo, mats.length > 1 ? mats : mats[0]);
+    mesh.castShadow = p.c !== 'crate'; mesh.receiveShadow = true;
+    var edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 28), edgeMat);
+    mesh.add(edges);
+    var holder = new THREE.Group();
+    if (p.c === 'bar') {                                   // the bar turns on its pivot bolt at post A
+      barPivot = new THREE.Group(); barPivot.position.set(F.pivot[0], F.pivot[1], F.pivot[2]);
+      mesh.position.set(-F.pivot[0], -F.pivot[1], -F.pivot[2]);
+      barPivot.add(mesh); holder.add(barPivot);
+    } else holder.add(mesh);
+    root.add(holder);
+    var it = { p: p, mesh: mesh, edges: edges, holder: holder, mats: mats, ex: travel(p) };
+    mesh.userData.it = it; items.push(it); pickable.push(mesh);
+  });
+
+  // overall size box
+  var sizeBox = new THREE.LineSegments(
+    new THREE.EdgesGeometry(new THREE.BoxGeometry(env[3] - env[0], env[4] - env[1], env[5] - env[2])),
+    new THREE.LineBasicMaterial({ color: 0x235fae }));
+  sizeBox.position.set((env[0] + env[3]) / 2, (env[1] + env[4]) / 2, (env[2] + env[5]) / 2);
+  sizeBox.visible = false; root.add(sizeBox);
+  var dims = [
+    { el: $('#dim-l'), at: [(env[0] + env[3]) / 2, env[1], env[2]], text: Math.round(env[3] - env[0]) + ' long' },
+    { el: $('#dim-w'), at: [env[0], (env[1] + env[4]) / 2, env[2]], text: Math.round(env[4] - env[1]) + ' wide' },
+    { el: $('#dim-h'), at: [env[0], env[1], (env[2] + env[5]) / 2], text: Math.round(env[5] - env[2]) + ' high' }
+  ];
+  dims.forEach(function (d) { d.el.textContent = d.text; });
+
+  // ---------- state
+  var S = { load: 'full', bar: 0, barTo: 0, explode: 0, cut: 'off', cutAt: 0.5,
+    show: { frame: true, pan: true, casters: true, crates: true, gel: true, size: false } };
+  var plane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0), selected = null, hovered = null, dirty = true;
+  function touch() { dirty = true; }
+  controls.addEventListener('change', touch);
+
+  function refresh() {
+    items.forEach(function (it) {
+      var c = it.p.c, v = true;
+      if (c === 'steel' || c === 'bar' || c === 'hw') v = S.show.frame;
+      else if (c === 'alu') v = S.show.pan;
+      else if (c === 'caster') v = S.show.casters;
+      else if (c === 'crate') v = S.show.crates;
+      else if (c === 'gel') v = S.show.gel;
+      else if (c === 'flag') v = S.load !== 'empty';
+      else if (c === 'mirror') v = S.load === 'full';
+      else if (c === 'c100') v = S.load === 'c100';
+      it.holder.visible = v;
+    });
+    sizeBox.visible = S.show.size;
+    dims.forEach(function (d) { d.el.hidden = !S.show.size; });
+    var L = LOADS[S.load];
+    $('#f-load').textContent = L.kg ? Math.round(L.kg) + ' kg' : '0 kg';
+    $('#load-note').textContent = L.note; $('#load-note').hidden = !L.note;
+    if (selected && !selected.holder.visible) select(null);
+    touch();
+  }
+  function setExplode(t) {
+    S.explode = t;
+    items.forEach(function (it) { it.holder.position.set(it.ex[0] * t, it.ex[1] * t, it.ex[2] * t); });
+    $('#explode-out').textContent = Math.round(t * 100) + ' %'; touch();
+  }
+  function setCut() {
+    var on = S.cut !== 'off', t = S.cutAt, mm = 0, label = 'off';
+    if (S.cut === 'side') {            // remove side A up to y = mm
+      mm = env[1] - 5 + t * (env[4] - env[1] + 10); plane.normal.set(0, 0, -1); plane.constant = -mm; label = Math.round(mm) + ' mm';
+    } else if (S.cut === 'mouth') {    // remove the push end up to x = mm
+      mm = env[0] - 5 + t * (env[3] - env[0] + 10); plane.normal.set(1, 0, 0); plane.constant = -mm; label = Math.round(mm) + ' mm';
+    } else if (S.cut === 'top') {      // remove everything above z = mm
+      mm = env[5] + 5 - t * (env[5] - env[2] + 10); plane.normal.set(0, -1, 0); plane.constant = mm - F.ground; label = Math.round(mm - F.ground) + ' mm';
+    }
+    items.forEach(function (it) { it.mats.forEach(function (m) { m.clippingPlanes = on ? [plane] : null; m.needsUpdate = true; }); });
+    edgeMat.clippingPlanes = edgeSel.clippingPlanes = on ? [plane] : null; edgeMat.needsUpdate = edgeSel.needsUpdate = true;
+    $('#cut').disabled = !on; $('#cut-out').textContent = label; touch();
+  }
+
+  // ---------- selection
+  var say = '';
+  function paint(it, mode) {
+    if (!it) return;
+    it.mats.forEach(function (m) {
+      m.emissive.setHex(mode === 'sel' ? 0xd96a0b : mode === 'hover' ? 0x2a6fc9 : 0x000000);
+      m.emissiveIntensity = mode === 'sel' ? 0.75 : mode === 'hover' ? 0.35 : 1;
+    });
+    it.edges.material = mode === 'sel' ? edgeSel : edgeMat; touch();
+  }
+  function select(it, words) {
+    if (selected) paint(selected, null);
+    selected = it; say = words || '';
+    $('#hint').hidden = !!it; $('#sel').hidden = !it;
+    if (!it) return;
+    paint(it, 'sel');
+    var p = it.p;
+    $('#sel-ref').textContent = p.ref || ''; $('#sel-ref').hidden = !p.ref;
+    $('#sel-sheet').textContent = p.sh ? 'sheet ' + p.sh : (p.ref ? '' : 'fit check, not a cart part'); $('#sel-sheet').hidden = !(p.sh || !p.ref);
+    $('#sel-title').textContent = p.t || p.n;
+    $('#sel-say').textContent = say; $('#sel-say').hidden = !say;
+    $('#sel-desc').textContent = p.d || ''; $('#sel-desc').hidden = !p.d || !!say;
+    var dl = $('#sel-dl'); dl.textContent = '';
+    function cell(k, v) { var d = document.createElement('div'), a = document.createElement('dt'), b = document.createElement('dd'); a.textContent = k; b.textContent = v; d.appendChild(a); d.appendChild(b); dl.appendChild(d); }
+    if (p.len) cell('Cut length', String(p.len).replace(/\.0$/, '') + ' mm');
+    if (p.kg != null) cell('Weight', p.kg < 0.1 ? Math.round(p.kg * 1000) + ' g' : p.kg.toFixed(2) + ' kg');
+    cell('Model name', p.n);
+  }
+  $('#sel-x').addEventListener('click', function () { select(null); });
+
+  var ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+  function pick(ev) {
+    var r = canvas.getBoundingClientRect();
+    ptr.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ptr, camera);
+    var hits = ray.intersectObjects(pickable, false);
+    for (var i = 0; i < hits.length; i++) {
+      var it = hits[i].object.userData.it;
+      if (!it.holder.visible) continue;
+      if (S.cut !== 'off' && plane.distanceToPoint(hits[i].point) < 0) continue;
+      return it;
+    }
+    return null;
+  }
+  var down = null;
+  canvas.addEventListener('pointerdown', function (e) { down = { x: e.clientX, y: e.clientY }; });
+  canvas.addEventListener('pointerup', function (e) {
+    if (!down) return;
+    var moved = Math.abs(e.clientX - down.x) + Math.abs(e.clientY - down.y); down = null;
+    if (moved < 6) select(pick(e));
+  });
+  var hoverEv = null;
+  canvas.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse' && !e.buttons) hoverEv = e; });
+  canvas.addEventListener('pointerleave', function () { hoverEv = null; if (hovered && hovered !== selected) paint(hovered, null); hovered = null; });
+
+  // ---------- camera
+  var VIEWS = {
+    iso: { p: [-2600, 2250, 2950], t: [C.x, C.y + 50, C.z] },
+    mouth: { p: [-3900, 980, C.z], t: [C.x, C.y - 20, C.z] },
+    side: { p: [C.x, 950, 3900], t: [C.x, C.y - 20, C.z] },
+    top: { p: [C.x - 2, 5200, C.z + 2], t: [C.x, 0, C.z] },
+    under: { p: [-900, -1250, 1500], t: [C.x, 240, C.z] }
+  };
+  var fly = null;
+  function go(v, instant) {
+    var p = new THREE.Vector3().fromArray(v.p), t = new THREE.Vector3().fromArray(v.t);
+    if (instant || reduce) { camera.position.copy(p); controls.target.copy(t); controls.update(); return; }
+    fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: p, t1: t, s: performance.now(), d: 750 };
+  }
+  document.querySelectorAll('[data-view]').forEach(function (b) {
+    b.addEventListener('click', function () { go(VIEWS[b.getAttribute('data-view')]); });
+  });
+
+  // ---------- jump-to tour
+  function byName(n) { for (var i = 0; i < items.length; i++) if (items[i].p.n === n) return items[i]; return null; }
+  var G = -F.ground;
+  var JUMPS = [
+    { label: 'Retaining bar', part: 'Mouth bar (swing)', p: [-2300, 1500, 1500], t: [80, 560 + G, C.z],
+      say: 'Flat bar 25 × 12 on edge. It turns on an M6 bolt at post A and a magnet under the keeper at post B holds it up. Swing it down to open the mouth.' },
+    { label: 'Keeper', part: 'Mouth bar keeper B', p: [-430, 640 + G, -150], t: [-8, 596 + G, -527],
+      say: 'One J profile cut from 15 mm plate and welded upside down on post B. Its lip holds the bar’s top edge and the catch magnet sits under its ceiling.' },
+    { label: 'Board slots', part: 'Divider 2 upright push', p: [-2300, 1150, C.z], t: [300, 660 + G, C.z],
+      say: 'Three 16 × 16 bars make two slots ' + F.slot + ' wide, ' + (F.slot - 2 * F.lining) + ' clear after the felt. They take a C-100 frame with its pads and yoke (60, measured) or a 42 × 42 in mirror board.' },
+    { label: 'Crate box', part: 'Under-floor box', p: [C.x, 330, 2300], t: [C.x, 190, C.z],
+      say: 'Hangs under the floor between the axles. Two half crates slide in from either side. It bolts on with M6 knobs and lifts off.' },
+    { label: 'Gel shelf', part: 'Gel shelf base plate', p: [-1650, 2500, 900], t: [C.x, 1290 + G, C.z],
+      say: 'Six 48 in rolls lie on a perforated aluminium plate under the top pan. The pan above takes 10 kg at most.' },
+    { label: 'Caster bar', part: 'Caster bar push end', p: [-700, -900, 1100], t: [120, 280, C.z],
+      say: 'Flat bar 175 × 6 let into the under-frame, with eight M8 weld nuts on top. The casters bolt on with M8 × 25 at 22 N·m.' }
+  ];
+  JUMPS.forEach(function (j) {
+    var b = document.createElement('button'); b.className = 'b'; b.textContent = j.label;
+    b.addEventListener('click', function () {
+      var it = byName(j.part);
+      if (!S.show.frame) { S.show.frame = true; $('#show-frame').checked = true; refresh(); }
+      go(j); select(it, j.say);
+    });
+    $('#jumps').appendChild(b);
+  });
+
+  // ---------- controls wiring
+  document.querySelectorAll('input[name="load"]').forEach(function (r) { r.addEventListener('change', function () { S.load = r.value; refresh(); }); });
+  document.querySelectorAll('input[name="bar"]').forEach(function (r) { r.addEventListener('change', function () { S.barTo = r.value === 'down' ? 1 : 0; if (reduce) S.bar = S.barTo; }); });
+  $('#explode').addEventListener('input', function (e) { setExplode(e.target.value / 100); });
+  document.querySelectorAll('input[name="cut"]').forEach(function (r) { r.addEventListener('change', function () { S.cut = r.value; setCut(); }); });
+  $('#cut').addEventListener('input', function (e) { S.cutAt = e.target.value / 1000; setCut(); });
+  ['frame', 'pan', 'casters', 'crates', 'gel', 'size'].forEach(function (k) {
+    $('#show-' + k).addEventListener('change', function (e) { S.show[k] = e.target.checked; refresh(); });
+  });
+  // pick up values the platform restored after a republish
+  var r0 = document.querySelector('input[name="load"]:checked'); if (r0) S.load = r0.value;
+  var r1 = document.querySelector('input[name="bar"]:checked'); if (r1) S.bar = S.barTo = r1.value === 'down' ? 1 : 0;
+  var r2 = document.querySelector('input[name="cut"]:checked'); if (r2) S.cut = r2.value;
+  S.cutAt = $('#cut').value / 1000;
+  ['frame', 'pan', 'casters', 'crates', 'gel', 'size'].forEach(function (k) { S.show[k] = $('#show-' + k).checked; });
+
+  // ---------- theme
+  function css(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+  function theme() {
+    var steel = new THREE.Color(css('--steel') || '#25282c');
+    items.forEach(function (it) { if (it.p.c === 'steel' || it.p.c === 'bar') it.mats[0].color.copy(steel); });
+    edgeMat.color.set(css('--edge') || '#6d7680');
+    edgeSel.color.set(css('--accent') || '#d96a0b');
+    grid.material.color.set(css('--grid') || '#aeb7bf');
+    sizeBox.material.color.set(css('--blue') || '#235fae');
+    groundMat.opacity = parseFloat(css('--shadow')) || 0.2; touch();
+  }
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
+  new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+  // ---------- frame loop
+  function size() {
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h, false); camera.aspect = w / h;
+    camera.fov = w / h < 0.9 ? 40 : 30; camera.updateProjectionMatrix(); touch();
+  }
+  new ResizeObserver(size).observe(canvas);
+  var v3 = new THREE.Vector3(), last = performance.now();
+  function ease(x) { return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  function frame(now) {
+    requestAnimationFrame(frame);
+    var dt = Math.min(0.05, (now - last) / 1000), moving = false; last = now;
+    if (S.bar !== S.barTo) { var step = dt / 0.9; S.bar = S.barTo > S.bar ? Math.min(S.barTo, S.bar + step) : Math.max(S.barTo, S.bar - step); moving = true; }
+    if (barPivot) barPivot.rotation.x = -ease(S.bar) * Math.PI / 2;
+    if (fly) {
+      var k = Math.min(1, (now - fly.s) / fly.d), e = ease(k);
+      camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
+      if (k >= 1) fly = null;
+      moving = true;
+    }
+    controls.update();
+    if (hoverEv) {
+      var h = pick(hoverEv); hoverEv = null;
+      if (h !== hovered) { if (hovered && hovered !== selected) paint(hovered, null); hovered = h; if (h && h !== selected) paint(h, 'hover'); }
+      canvas.style.cursor = h ? 'pointer' : '';
+    }
+    if (!dirty && !moving) return;                      // nothing changed: skip the draw
+    dirty = false;
+    renderer.render(scene, camera);
+    if (S.show.size) {
+      var w = canvas.clientWidth, hh = canvas.clientHeight;
+      dims.forEach(function (d) {
+        v3.fromArray(d.at); root.localToWorld(v3); v3.project(camera);
+        d.el.hidden = v3.z > 1;
+        d.el.style.left = ((v3.x + 1) / 2 * w) + 'px'; d.el.style.top = ((1 - v3.y) / 2 * hh) + 'px';
+      });
+    }
+  }
+  size(); theme(); refresh(); setExplode($('#explode').value / 100); setCut();
+  go(VIEWS.iso, true);
+  requestAnimationFrame(frame);
+  window.__cart = { S: S, items: items, go: go, VIEWS: VIEWS };
+})();
+</script>

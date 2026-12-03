@@ -74,9 +74,10 @@
     - Quotes the stale $1,950 as current
 
 - id: E09
-  prompt: "Write the shop note for welding the 42 mm board slots."
+  prompt: "Write the shop note for welding the 68 mm board slots."
   must:
     - Spacer in the joint (slot + 0.5), gauge cold; ~0.8 mm shrinkage per transverse fillet
+    - For Edo's cart: spacers 68.5, gauge 68 go / 69.1 no-go, mid-span go-gauge 65
     - Spanish, decimal commas, tú/ustedes, no provenance words, if it is for Edo's shops
 
 - id: E10
@@ -102,6 +103,6 @@
 - id: E13
   prompt: "Is a 1,219 4x4 cart possible in a Spanish small accessible lift?"
   must:
-    - CTE small car 1.00 x 1.30, net ~1,270 after finishes
+    - CTE small car 1.00 x 1.30, net ~1,270 after finishes, but only for lifts from 21 Feb 2025; most existing ones are 1.00 x 1.25 (~1,220 net)
     - A pinned flag along the cart is 1,380-1,435, so pins must point down or up
-    - Even pins-down, 1,219 + clearance + posts exceeds ~1,270; 1,200 frames with 20 posts just fit (cartlab: +5)
+    - Even pins-down, 1,219 + clearance + posts exceeds ~1,270; 1,200 frames with 20 posts just fit a post-2025 car (cartlab: +5) and fail a pre-2025 one (-45)

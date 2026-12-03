@@ -1,0 +1,407 @@
+[
+ {
+  "en": "4x4 FLAG CART — FRAME AND RAILS — REV 01",
+  "raw": "4x4 FLAG CART — FRAME AND RAILS — REV 01",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Posts, square-tube side rails, flat-bar far crossbars, the cage longs (two longs, no end members, 1247 above the floor) and the pan longs over the post tops, 124 higher: the gel-shelf layer, the only addition on this sheet (99 clear between the two). All mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27. Basis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "raw": "Posts, square-tube side rails, flat-bar far crossbars, the cage longs (two longs, no end members, 1247 above the floor) and the pan longs over the post tops,\n124 higher: the gel-shelf layer, the only addition on this sheet (99 clear between the two). All mm. Model z = 0 at the underside of the under-frame; ground 291 below it; floor at z 27.\nBasis column: M = fixed dimension, P = shop practice (an equivalent may be proposed in writing), E = client requirement.",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "SIDE ELEVATION, side A (outside face). Rails and cage long between the posts; the pan long lies on the post tops.",
+  "raw": "SIDE ELEVATION, side A (outside face). Rails and cage long between the posts; the pan long lies on the post tops.",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1320 overall",
+  "raw": "1320 overall",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1270 clear between the posts (rails, cage longs)",
+  "raw": "1270 clear between the posts (rails, cage longs)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "926 lower rail bottom",
+  "raw": "926 lower rail bottom",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1128 upper rail bottom",
+  "raw": "1128 upper rail bottom",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1565 cage long underside",
+  "raw": "1565 cage long underside",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1714 pan long top",
+  "raw": "1714 pan long top",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "608 floor to lower rail",
+  "raw": "608 floor to lower rail",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "810 floor to upper rail",
+  "raw": "810 floor to upper rail",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1247 floor to cage long (flag 1219 + 28)",
+  "raw": "1247 floor to cage long (flag 1219 + 28)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "99 clear for rolls (E)",
+  "raw": "99 clear for rolls (E)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "post 1373",
+  "raw": "post 1373",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "FAR-END ELEVATION (side A left)",
+  "raw": "FAR-END ELEVATION (side A left)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "490 between the posts",
+  "raw": "490 between the posts",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "CAGE LONGS, plan (pan longs removed)",
+  "raw": "CAGE LONGS, plan (pan longs removed)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "1270 longs",
+  "raw": "1270 longs",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "dashed: gel far plate; mid bars 440 lower",
+  "raw": "dashed: gel far plate; mid bars 440 lower",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "RAIL TO POST (plan section through a rail)",
+  "raw": "RAIL TO POST (plan section through a rail)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "25 post",
+  "raw": "25 post",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "SHS 25x25x1.5, flush with the post inside and out. Top and bottom: fillet a=1.5. Sides: flare welds on the post's corner radii, filled flush and dressed (weld metal only, do not thin the 1.5 walls). Weld on the bench.",
+  "raw": "SHS 25x25x1.5, flush with the post inside and out.\nTop and bottom: fillet a=1.5. Sides: flare welds on the\npost's corner radii, filled flush and dressed (weld metal\nonly, do not thin the 1.5 walls). Weld on the bench.",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "FRAME MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "raw": "FRAME MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "corners, z 25-1398; tops closed by the pan longs lying on them",
+  "raw": "corners, z 25-1398; tops closed by the pan longs lying on them",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "M: flush, stop under the top longs. +124 for the gel shelf (E)",
+  "raw": "M: flush, stop under the top longs. +124 for the gel shelf (E)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Side rails (4)",
+  "raw": "Side rails (4)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "y 0-25 and 515-540 (flush inside and out), z 635-660 and 837-862",
+  "raw": "y 0-25 and 515-540 (flush inside and out), z 635-660 and 837-862",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "M: at 608 / 810 above the floor (1/2, 2/3 of a flag). E: frame tube; Ø5 vent underside",
+  "raw": "M: at 608 / 810 above the floor (1/2, 2/3 of a flag).  E: frame tube; Ø5 vent underside",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Far crossbars (2)",
+  "raw": "Far crossbars (2)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "flat 25x5 / 50x5 on edge",
+  "raw": "flat 25x5 / 50x5 on edge",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "x 1315-1320 (flush with the far face), bottoms at the rail heights; the upper one 50 tall",
+  "raw": "x 1315-1320 (flush with the far face), bottoms at the rail heights; the upper one 50 tall",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "M: lower 25 tall, upper 50 tall, flat bar. No hook tabs; push end open",
+  "raw": "M: lower 25 tall, upper 50 tall, flat bar. No hook tabs; push end open",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Cage longs (2)",
+  "raw": "Cage longs (2)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "between the posts, z 1274-1299 (1247 above the floor); no end members",
+  "raw": "between the posts, z 1274-1299 (1247 above the floor); no end members",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "M; between the posts, which continue to the pan longs (E)",
+  "raw": "M; between the posts, which continue to the pan longs (E)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Pan longs (2)",
+  "raw": "Pan longs (2)",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "lying on the post tops, full length, z 1398-1423; no end members, the pan spans between them",
+  "raw": "lying on the post tops, full length, z 1398-1423; no end members, the pan spans between them",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "M construction (longs on the posts, pan on the longs) at E height, +124. Cut 1317, capped 1.5 each end",
+  "raw": "M construction (longs on the posts, pan on the longs) at E height, +124. Cut 1317, capped 1.5 each end",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "Frame: 18.88 kg of steel (posts 6.08, rails 5.62, crossbars 1.44, cage longs 2.81, pan longs 2.92). Heights above ground: floor 318, rails 926 / 1128, cage longs 1565-1590, pan long top 1714.",
+  "raw": "Frame: 18.88 kg of steel (posts 6.08, rails 5.62, crossbars 1.44, cage longs 2.81, pan longs 2.92).  Heights above ground: floor 318, rails 926 / 1128, cage longs 1565-1590, pan long top 1714.",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "NOTES. Build: side ladders flat on the bench (two posts + two rails + cage long per side, jig-held): weld all four seams at every rail and cage-long end and dress both flush faces on the bench, turning the ladder over; rails straight within 1 after dressing; then stand them on the under-frame after the tray is on (base note 11) and join with the far crossbars; square and plumb, diagonals <= 3 at every level; pan longs on the post tops AFTER the gel shelf (gel sheet). Welds (UNE-EN ISO 2553): side rails (25x25 tube) butt to the post faces, flush inside and out: fillet a=1.5 top and bottom, both flush sides filled and dressed; far crossbars (flat bar) butt to the post faces, far face flush: fillet a=1.5 on the three open sides, flush side filled and ground. Cage longs: as the rails (flush inside and out; the gel rolls slide on the inner face). Pan longs on the post tops: fillet a=1.5 on the open sides, closes the post; Ø5 vent in each post below the long; the pan longs are cut 1.5 short each end and capped with a 25x25x1.5 plate welded flush over the end. Datums: push face (x), side A (y), under-frame underside (z); heights from z 0, not from the tray floor. ISO 2768-mK; posts cut as a matched set +0/-0.5; clear 1270 +2/-0. Tube S235JRH, flat bar S275JR. Use: in a van, lash with two straps round the posts just above the upper rail to the van wall, never over the pan or a top long; the rails are not a step; other use limits on sheet 1 (note 9); break all flat-bar edges.",
+  "raw": "NOTES.  Build: side ladders flat on the bench (two posts + two rails + cage long per side, jig-held): weld all four seams at every rail and cage-long end and dress both flush faces on the bench, turning the ladder over; rails\nstraight within 1 after dressing; then stand them on the under-frame after the tray is on (base note 11) and join with the far crossbars; square and plumb, diagonals <= 3 at every level; pan longs on the post tops AFTER the gel\nshelf (gel sheet).  Welds (UNE-EN ISO 2553): side rails (25x25 tube) butt to the post faces, flush inside and out: fillet a=1.5 top and bottom, both flush sides filled and dressed; far crossbars (flat bar) butt to the post\nfaces, far face flush: fillet a=1.5 on the three open sides, flush side filled and ground. Cage longs: as the rails (flush inside and out; the gel rolls slide on the inner face). Pan longs on the post tops: fillet a=1.5 on the\nopen sides, closes the post; Ø5 vent in each post below the long; the pan longs are cut 1.5 short each end and capped with a 25x25x1.5 plate welded flush over the end.  Datums: push face (x), side A (y), under-frame underside\n(z); heights from z 0, not from the tray floor. ISO 2768-mK; posts cut as a matched set +0/-0.5; clear 1270 +2/-0. Tube S235JRH, flat bar S275JR.  Use: in a van, lash with two straps round the posts just above the upper rail to\nthe van wall, never over the pan or a top long; the rails are not a step; other use limits on sheet 1 (note 9); break all flat-bar edges.",
+  "sheet": "frame_sheet.py"
+ },
+ {
+  "en": "4x4 FLAG CART — GEL SHELF — REV 01",
+  "raw": "4x4 FLAG CART — GEL SHELF — REV 01",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "E: 48 in gel rolls lie lengthwise, side by side, on a 1.5 mm perforated aluminium base plate carried by three flat bars on edge let in between the cage longs (the longs stand 10 above it: rolls cannot roll off the sides), against a 1.5 mm plate at the far end; the mouth is open and level (no gate, no stop: the client runs his own cord across the mouth; the base plate runs over the tie on the divider bar heads to the mouth); the pan frame sits 124 above the cage frame to make the room (134 clear from the bed to the pan floor: rolls up to Ø125). All mm. Model z = 0 at the underside of the under-frame; ground 291 below it. Cage longs z 1274-1299 (frame sheet); pan longs z 1398-1423 on the post tops (pan sheet).",
+  "raw": "E: 48 in gel rolls lie lengthwise, side by side, on a 1.5 mm perforated aluminium base plate carried by three flat bars on edge let in between the cage longs (the longs stand 10 above it: rolls cannot roll off the sides), against a 1.5 mm plate at the far end;\nthe mouth is open and level (no gate, no stop: the client runs his own cord across the mouth; the base plate runs over the tie on the divider bar heads to the mouth); the pan frame sits 124 above the cage frame to make the room (134 clear from the bed to the pan floor: rolls up to Ø125).\nAll mm. Model z = 0 at the underside of the under-frame; ground 291 below it. Cage longs z 1274-1299 (frame sheet); pan longs z 1398-1423 on the post tops (pan sheet).",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "PLAN AT THE SHELF LEVEL, pan removed (push end on the left, side A at the bottom; six Ø50 rolls ghosted)",
+  "raw": "PLAN AT THE SHELF LEVEL, pan removed  (push end on the left, side A at the bottom; six Ø50 rolls ghosted)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "from the push face: mouth tie x 2-32 (on the divider bar heads), bed bars x 380 / 685 / 990 (on edge, between the longs), far plate at x 1295 with a 30 foot and a 10 return; base plate x 2-1292 over all of them, 7 rivets (o); rolls x 73.5-1293.5 (1220) lie on the plate.",
+  "raw": "from the push face: mouth tie x 2-32 (on the divider bar heads), bed bars x 380 / 685 / 990 (on edge, between the longs),\nfar plate at x 1295 with a 30 foot and a 10 return; base plate x 2-1292 over all of them, 7 rivets (o); rolls x 73.5-1293.5 (1220) lie on the plate.",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "490 between the longs (see the fit table)",
+  "raw": "490 between the longs (see the fit table)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "LONG SECTION through lane 1 (y = 65.8), looking toward side B",
+  "raw": "LONG SECTION through lane 1 (y = 65.8), looking toward side B",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "10 lip",
+  "raw": "10 lip",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "134 to the pan",
+  "raw": "134 to the pan",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "1274-1423 (1565-1714 AGL)",
+  "raw": "1274-1423 (1565-1714 AGL)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "mouth open and level: the base plate runs over the tie (the divider bars stop at z 1284.5 under it) to the push face; rolls slide straight in and out on it; the client's own cord across the mouth holds them on a ramp",
+  "raw": "mouth open and level: the base plate runs over the tie (the divider bars stop at z 1284.5 under it) to the push face;\nrolls slide straight in and out on it; the client's own cord across the mouth holds them on a ramp",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "far plate 1.5 mm folded Z, z 1286-1398 (to the post tops), between the far posts: fillet a=1.5 behind, the front butt filled and dressed; 30 foot under the base plate; 10 return at the top",
+  "raw": "far plate 1.5 mm folded Z, z 1286-1398 (to the post tops), between the far posts: fillet a=1.5 behind, the front butt filled and dressed; 30 foot under the base plate; 10 return at the top",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "bed bars 15x5 on edge let in between the longs, tops 11.5 below them; 1.5 base plate on the bars, tie and foot, 10 below the longs (side lip)",
+  "raw": "bed bars 15x5 on edge let in between the longs, tops 11.5 below them; 1.5 base plate on the bars, tie and foot, 10 below the longs (side lip)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "MOUTH ELEVATION (from the push end, side A on the left; pan on, rolls Ø50 / Ø75 ghosted)",
+  "raw": "MOUTH ELEVATION (from the push end, side A on the left; pan on, rolls Ø50 / Ø75 ghosted)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "posts to z 1398",
+  "raw": "posts to z 1398",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "mouth open and level: nothing in front of the posts, nothing inside the opening; the base plate's top is the bed level",
+  "raw": "mouth open and level: nothing in front of the posts, nothing inside the opening;\nthe base plate's top is the bed level",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "tie 30x3 lying on the three bar heads (bars stop at z 1284.5), between the posts: welded to both posts and to each head (dividers sheet: tie before use); top at z 1287.5, under the 1.5 base plate (bed z 1289)",
+  "raw": "tie 30x3 lying on the three bar heads (bars stop at z 1284.5), between the posts: welded to both posts\nand to each head (dividers sheet: tie before use); top at z 1287.5, under the 1.5 base plate (bed z 1289)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "FAR PLATE (from the push end): folded Z, no holes",
+  "raw": "FAR PLATE (from the push end): folded Z, no holes",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "488 plate (between the far posts, 1 clear each side)",
+  "raw": "488 plate (between the far posts, 1 clear each side)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "fold line: 30 foot toward the mouth at z 1286 (top at 1287.5, under the base plate)",
+  "raw": "fold line: 30 foot toward the mouth at z 1286 (top at 1287.5, under the base plate)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "top fold: 10 return toward the far end at z 1396.5 (stops drumming); no holes in the face",
+  "raw": "top fold: 10 return toward the far end at z 1396.5 (stops drumming); no holes in the face",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "GEL SHELF MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "raw": "GEL SHELF MEMBERS (all read from the model; Ref. = cut-list reference, as on the balloons)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "Bed bars (3)",
+  "raw": "Bed bars (3)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "flat 15x5 on edge",
+  "raw": "flat 15x5 on edge",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "x 380 / 685 / 990, between the longs' inner faces, z 1272.5-1287.5 (tops 11.5 below the longs)",
+  "raw": "x 380 / 685 / 990, between the longs' inner faces, z 1272.5-1287.5 (tops 11.5 below the longs)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "E: carry the base plate",
+  "raw": "E: carry the base plate",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "Mouth tie",
+  "raw": "Mouth tie",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "flat 30x3",
+  "raw": "flat 30x3",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "x 2-32, y 25-515, z 1284.5-1287.5, on the divider bar heads, between the posts",
+  "raw": "x 2-32, y 25-515, z 1284.5-1287.5, on the divider bar heads, between the posts",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "E: ties the bar heads; carries the plate's front edge",
+  "raw": "E: ties the bar heads; carries the plate's front edge",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "Far plate",
+  "raw": "Far plate",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "sheet 1.5",
+  "raw": "sheet 1.5",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "x 1295-1296.5 between the far posts (1 clear each side), z 1286-1398; 30 foot toward the mouth (top at 1287.5), 10 return toward the far end; no holes; cut to fit",
+  "raw": "x 1295-1296.5 between the far posts (1 clear each side), z 1286-1398; 30 foot toward the mouth (top at 1287.5), 10 return toward the far end; no holes; cut to fit",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "E: closes the shelf; foot carries the plate",
+  "raw": "E: closes the shelf; foot carries the plate",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "Base plate",
+  "raw": "Base plate",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "perforated alu 1.5, Ø5 at 8",
+  "raw": "perforated alu 1.5, Ø5 at 8",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "x 2-1292, y 26-514, z 1287.5-1289, on the bars, tie and foot; corners notched 5x5; 7 rivets",
+  "raw": "x 2-1292, y 26-514, z 1287.5-1289, on the bars, tie and foot; corners notched 5x5; 7 rivets",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "E: shelf floor: nothing drops onto the flags",
+  "raw": "E: shelf floor: nothing drops onto the flags",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "z 1274-1299, between the posts (frame sheet)",
+  "raw": "z 1274-1299, between the posts (frame sheet)",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "M; the bed bars are let in between them",
+  "raw": "M; the bed bars are let in between them",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "Gel shelf: 2.1 kg of steel + 1.7 kg aluminium base plate. Fit check on the model: 6 rolls Ø50 x 1220 side by side, 0 clashes. FIT (490 wide, 134 clear, pitch Ø+2): slim 1 in-core colour rolls Ø34-38 → 12-13 across; 1 in-core diffusion Ø40-46 → 10-11; 2 in-core colour Ø58 → 8; 2 in-core heavy diffusion Ø60-64 → 7; 48 in black foil in its tube Ø55-60 → 7-8; flexible reflector roll in its 89 box → 5. Two 24 in rolls go in line (41 spare). Never: boxed 48 in rolls (boxes 1308-1321 overhang the mouth) and 60 in widths (1524 long).",
+  "raw": "Gel shelf: 2.1 kg of steel + 1.7 kg aluminium base plate.  Fit check on the model: 6 rolls Ø50 x 1220 side by side, 0\nclashes. FIT (490 wide, 134 clear, pitch Ø+2): slim 1 in-core colour rolls Ø34-38 → 12-13 across; 1 in-core diffusion\nØ40-46 → 10-11; 2 in-core colour Ø58 → 8; 2 in-core heavy diffusion Ø60-64 → 7; 48 in black foil in its tube Ø55-60 →\n7-8; flexible reflector roll in its 89 box → 5.  Two 24 in rolls go in line (41 spare). Never: boxed 48 in rolls\n(boxes 1308-1321 overhang the mouth) and 60 in widths (1524 long).",
+  "sheet": "gel_sheet.py"
+ },
+ {
+  "en": "NOTES. No gate and no stop: the mouth is open and level; the client runs his own cord across the mouth, post to post. In: roll in over the base plate to the far plate. Out: pull by the body (not the nose: a part-used roll telescopes). Retention: nose-down ramp, a roll starts to slide at 14-19° (core / gel face on paint) and nothing on the cart stops it: the cord across the mouth does; nose-up, the rolls already touch the plate; cross-tilt, the 10 lip holds a packed row past 20°. Build (after the frame and dividers): bed bars cut to fit between the longs, tops gauged 11.5 below the longs' tops, a=1.5 both faces each end, stopping 2 below the bar top; tie laid on the three bar heads, squared to the posts, welded to both posts from below and on its edges (nothing on its top face) and to three sides of each head, 1x45 chamfer on its push edge (cut to fit, nominal 490); far plate folded (foot and return), cut to fit between the far posts' inner faces (488 nominal, 1 clear each side), its face in the posts' plane (front face flush with their mouth faces ±0.5), foot toward the mouth, foot top at the bed level ±0.5; back: fillet a=1.5 along both edges to the posts' inner faces, stitch 20/60; front: the 1 mm square butt filled and dressed flush; foot ends tacked 10 to the longs from below; before the pan longs go on. Every weld under the base plate stops 2 below the support level or is dressed flush with it. BASE PLATE A2 (after coating, and BEFORE the top pan A1: the foot rivets cannot be reached under the pan): perforated aluminium EN AW-5754 1.5 (Ø5 at 8 staggered, ~35 % open), cut 1290 x 488 to fit after the frame is welded (1 clear each side, 3 short of the far plate), corners notched 5 x 5, cut edges dressed smooth (the mouth edge on the sheet's plain margin if it has one), no folds, coated with the top pan; bedded on a thin bead of MS-polymer sealant (X2) along each bar top (no rattle). 7 large-flange blind rivets R2 Ø4.8 (flange Ø14), each through the nearest perforation (within 5 of the position; the plate is not drilled): 4 into the tie at x 17, y ≈ 100 / 241 / 299 / 440 (between the bar heads: nothing under the tie there), 3 into the foot at x 1279, y ≈ 100 / 270 / 440, those 3 perforations opened to Ø6.5 (slip: the aluminium grows ~0.5 more than the steel on a hot day); Ø4.9 drilled in the steel through the perforation (long-series bit or angle drill at the foot), zinc-rich primer in the hole; extended-nose riveter; grips with the coating ~4.8 at the tie, ~3.3 at the foot; the heads stand ~2: rolls ride over them. Tolerances: bed-bar tops, tie top and foot top coplanar within 1; far plate plumb within 2. Ease every bar end R1. Flags stop at z 1246, the bars' bottoms are at 1272.5. Not retained: a second layer of slim rolls.",
+  "raw": "NOTES.  No gate and no stop: the mouth is open and level; the client runs his own cord across the mouth, post to post. In: roll in over the base plate to the far plate. Out: pull by the body (not the nose: a part-used roll\ntelescopes). Retention: nose-down ramp, a roll starts to slide at 14-19° (core / gel face on paint) and nothing on the cart stops it: the cord across the mouth does; nose-up, the rolls already touch the plate; cross-tilt, the 10 lip\nholds a packed row past 20°. Build (after the frame and dividers): bed bars cut to fit between the longs, tops gauged 11.5 below the longs' tops, a=1.5 both faces each end, stopping 2 below the bar top; tie laid on the three bar\nheads, squared to the posts, welded to both posts from below and on its edges (nothing on its top face) and to three sides of each head, 1x45 chamfer on its push edge (cut to fit, nominal 490); far plate folded (foot and return),\ncut to fit between the far posts' inner faces (488 nominal, 1 clear each side), its face in the posts' plane (front face flush with their mouth faces ±0.5), foot toward the mouth, foot top at the bed level ±0.5; back: fillet a=1.5\nalong both edges to the posts' inner faces, stitch 20/60; front: the 1 mm square butt filled and dressed flush; foot ends tacked 10 to the longs from below; before the pan longs go on. Every weld under the base plate stops 2 below\nthe support level or is dressed flush with it. BASE PLATE A2 (after coating, and BEFORE the top pan A1: the foot rivets cannot be reached under the pan): perforated aluminium EN AW-5754 1.5 (Ø5 at 8 staggered, ~35 % open), cut 1290\nx 488 to fit after the frame is welded (1 clear each side, 3 short of the far plate), corners notched 5 x 5, cut edges dressed smooth (the mouth edge on the sheet's plain margin if it has one), no folds, coated with the top pan;\nbedded on a thin bead of MS-polymer sealant (X2) along each bar top (no rattle). 7 large-flange blind rivets R2 Ø4.8 (flange Ø14), each through the nearest perforation (within 5 of the position; the plate is not drilled): 4 into the\ntie at x 17, y ≈ 100 / 241 / 299 / 440 (between the bar heads: nothing under the tie there), 3 into the foot at x 1279, y ≈ 100 / 270 / 440, those 3 perforations opened to Ø6.5 (slip: the aluminium grows ~0.5 more than the steel on\na hot day); Ø4.9 drilled in the steel through the perforation (long-series bit or angle drill at the foot), zinc-rich primer in the hole; extended-nose riveter; grips with the coating ~4.8 at the tie, ~3.3 at the foot; the heads\nstand ~2: rolls ride over them. Tolerances: bed-bar tops, tie top and foot top coplanar within 1; far plate plumb within 2. Ease every bar end R1. Flags stop at z 1246, the bars' bottoms are at 1272.5. Not retained: a second layer\nof slim rolls.",
+  "sheet": "gel_sheet.py"
+ }
+]

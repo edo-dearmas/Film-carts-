@@ -20,9 +20,11 @@ Loaded length 1265, overall 1265 x 540 x 1545 mm; tare 42.7 kg; payload 106 kg; 
 | lift | EN 81-70 Type 1 | 1265 x 540 loaded | 1300 x 1000, door 800 | PASS | length +35, width +460, door +260; turning doesn't help |
 | lift | EN 81-70 Type 2 | 1265 x 540 loaded | 1400 x 1100, door 900 | PASS | length +135, width +560, door +360; turning doesn't help |
 | lift | EN 81-70 Type 3 | 1265 x 540 loaded | 2100 x 1100, door 900 | PASS | length +835, width +560, door +360; turning doesn't help |
-| lift | CTE small accessible car (net of 15 mm finishes) | 1265 x 540 loaded | 1270 x 970, door 800 | **MARGINAL** | length +5, width +430, door +260; turning doesn't help |
+| lift | CTE small accessible car from 21 Feb 2025 (net of 15 mm finishes) | 1265 x 540 loaded | 1270 x 970, door 800 | **MARGINAL** | length +5, width +430, door +260; turning doesn't help |
+| lift | CTE small accessible car before 21 Feb 2025 (net of 15 mm finishes) | 1265 x 540 loaded | 1220 x 970, door 800 | **FAIL** | length -45, width +430, door +260; turning doesn't help |
 | lift | CTE large accessible car (net of 15 mm finishes) | 1265 x 540 loaded | 1370 x 1070, door 800 | PASS | length +105, width +530, door +260; turning doesn't help |
 | lift | Retrofit 320 kg four-person | 1265 x 540 loaded | 1050 x 840, door 700 | **FAIL** | length -215, width +300, door +160; turning doesn't help |
+| lift | Existing-building smallest wheelchair-usable car (net of 15 mm finishes) | 1265 x 540 loaded | 1170 x 870, door 800 | **FAIL** | length -95, width +330, door +260; turning doesn't help |
 | door | Accessible door (CTE minimum clear) | 540 wide | 800 clear | PASS | +260 spare; handles and caster swing decide the marginal cases |
 | door | Spanish 825 leaf | 540 wide | 750 clear | PASS | +210 spare; handles and caster swing decide the marginal cases |
 | door | Spanish 725 leaf | 540 wide | 650 clear | PASS | +110 spare; handles and caster swing decide the marginal cases |

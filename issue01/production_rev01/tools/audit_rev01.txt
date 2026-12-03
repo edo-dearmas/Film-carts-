@@ -1,0 +1,7 @@
+=== OVERLAPS (mm^3) ===
+overlapping pairs: 0
+=== CONTACT CHECK (steel/plastic parts with no neighbour within 0.5 mm) ===
+=== KEY CLEARANCES ===
+flag bay clear height floor->deck frame underside: 1247.5 (flag 1219 + wear 3 -> 25.5 spare)
+flag bay clear length between uprights: 1270 (1219 ->  51 spare)
+handle z range: 675.9999999 1056.0000001  gel gate z: []
